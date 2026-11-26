@@ -151,7 +151,10 @@ def repeat_cloud(a, values, position, color, marker="o", horizontal=False):
         a.plot(position, np.median(values), "D", color="black", ms=3.8)
 
 
-def build(data, output, *, names=None, physiological_label="Earlier"):
+def build(
+    data, output, *, names=None, physiological_label="Earlier", reporting_labels=None
+):
+    reporting_labels = {} if reporting_labels is None else reporting_labels
     figure_names = NAMES if names is None else names
     if output.exists():
         raise FileExistsError(output)
@@ -798,7 +801,10 @@ def build(data, output, *, names=None, physiological_label="Earlier"):
         axis(
             a,
             "A",
-            "Participant support in all 112 model configurations",
+            reporting_labels.get(
+                "Participant support in all 112 model configurations",
+                "Participant support in all 112 model configurations",
+            ),
             "Model index",
             "Participants",
         )
@@ -819,7 +825,12 @@ def build(data, output, *, names=None, physiological_label="Earlier"):
             label="Insufficient",
         )
         a.set_yticks(yy, pretty)
-        axis(a, "B", "All 178 statistics", "Statistics")
+        axis(
+            a,
+            "B",
+            reporting_labels.get("All 178 statistics", "All 178 statistics"),
+            "Statistics",
+        )
         legend(a, ncol=2, loc="lower right")
         a = f.add_subplot(g[1, 1])
         a.bar(
@@ -831,7 +842,12 @@ def build(data, output, *, names=None, physiological_label="Earlier"):
             hatch="///",
         )
         a.set_xticks(yy, [physiological_label, "Joint", "EGG–Hb"])
-        axis(a, "C", "Rank failures retained", y="Failed fits")
+        axis(
+            a,
+            "C",
+            reporting_labels.get("Rank failures retained", "Rank failures retained"),
+            y="Failed fits",
+        )
         for i, v in enumerate(d.failed_fits):
             a.text(i, v + 2, str(int(v)), ha="center", fontsize=7.5)
         a.set_ylim(0, 140)
@@ -845,11 +861,17 @@ def build(data, output, *, names=None, physiological_label="Earlier"):
             ("R_main", "sparse_summary.json"): "Sparse FPCA",
             ("R_main", "gamm_summary.json"): "Additive mixed models",
             ("variability", "U06_variability_summary.json"): "Variability / burden",
-            ("python_remaining", "candidate_summary.json"): "Physiological candidates",
+            ("python_remaining", "candidate_summary.json"): reporting_labels.get(
+                "Physiological candidates", "Physiological candidates"
+            ),
             ("python_remaining", "cluster_summary.json"): "Trajectory partitions",
             ("observations", "VAS_observation_summary.json"): "Observed ratings",
-            ("observations", "five_to_ten_summary.json"): "Fixed OOF: 5 to 10 min",
-            ("observations", "next_rating_summary.json"): "Fixed OOF: next rating",
+            ("observations", "five_to_ten_summary.json"): reporting_labels.get(
+                "Fixed OOF: 5 to 10 min", "Fixed OOF: 5 to 10 min"
+            ),
+            ("observations", "next_rating_summary.json"): reporting_labels.get(
+                "Fixed OOF: next rating", "Fixed OOF: next rating"
+            ),
         }
         f = canvas(178)
         axes = f.subplots(2, 1, gridspec_kw={"height_ratios": [1, 1.5]})
@@ -897,7 +919,15 @@ def build(data, output, *, names=None, physiological_label="Earlier"):
         for i, r in enumerate(groups):
             a.text(r[1] + 4, i, f"{r[2]}/{r[1]}", va="center", fontsize=7.5)
         a.set_xlim(0, 420)
-        axis(a, "B", "Precision inventory: 1,255 statistics", "Statistics")
+        axis(
+            a,
+            "B",
+            reporting_labels.get(
+                "Precision inventory: 1,255 statistics",
+                "Precision inventory: 1,255 statistics",
+            ),
+            "Statistics",
+        )
         legend(a, ncol=2, loc="lower right")
         save(f, figure_names[8])
         recovery = table("TableS10_partition_recovery_and_baseline")

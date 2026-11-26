@@ -20,22 +20,33 @@ from capsaicin.aligned_artifacts import export_tables
 
 class AlignedReleaseTests(unittest.TestCase):
     def test_complete_numbering_and_byte_preservation(self):
-        config = json.loads(
-            (ROOT / "config/aligned_artifacts_20261027_v1.json").read_text()
-        )
-        with tempfile.TemporaryDirectory() as directory:
-            destination = Path(directory) / "tables"
-            export_tables(ROOT, config, destination)
-            self.assertEqual(len(list(destination.glob("*.csv"))), 31)
-            for name, source in config["table_sources"].items():
-                self.assertEqual(
-                    (destination / name).read_bytes(), (ROOT / source).read_bytes()
+        for release, count in (("20261027", 31), ("20261126", 33)):
+            with (
+                self.subTest(release=release),
+                tempfile.TemporaryDirectory() as directory,
+            ):
+                config = json.loads(
+                    (ROOT / f"config/aligned_artifacts_{release}_v1.json").read_text()
                 )
-        altered = {**config, "table_sources": dict(config["table_sources"])}
-        altered["table_sources"].pop("TableS28_common_support_timing_all432.csv")
-        with tempfile.TemporaryDirectory() as directory:
-            with self.assertRaisesRegex(ValueError, "exactly"):
-                export_tables(ROOT, altered, Path(directory) / "tables")
+                destination = Path(directory) / "tables"
+                export_tables(ROOT, config, destination)
+                self.assertEqual(len(list(destination.glob("*.csv"))), count)
+                for name, source in config["table_sources"].items():
+                    self.assertEqual(
+                        (destination / name).read_bytes(), (ROOT / source).read_bytes()
+                    )
+
+                sources = dict(config["table_sources"])
+                sources.pop("TableS28_common_support_timing_all432.csv")
+                with self.assertRaisesRegex(ValueError, "exactly"):
+                    export_tables(
+                        ROOT,
+                        {**config, "table_sources": sources},
+                        Path(directory) / "incomplete",
+                    )
+                config["inputs"] = []
+                with self.assertRaisesRegex(ValueError, "declared inputs"):
+                    export_tables(ROOT, config, Path(directory) / "undeclared")
 
     def test_synthetic_cluster_covariance_and_multiplicity(self):
         from capsaicin import physiology as module

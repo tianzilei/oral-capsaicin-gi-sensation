@@ -15,9 +15,10 @@
 | `privacy.py`, `scripts/deidentify_data.py` | Restricted random-ID export to a separate destination |
 | `final_figures.py`, `final_artifacts.py`, `aligned_artifacts.py` | Aggregate plotting and numbered table export |
 | `scripts/build_final_artifacts.py` | Public aggregate rendering command |
-| `scripts/verify_public_release.py`, `verify_repository_structure.py` | Current publication-tree checks |
+| `descriptive_reporting.py`, `scripts/build_descriptive_tables.py` | Early ratings by eventual stopping status, recording and model inclusion comparisons, and FPCA peak-score correlations |
+| `scripts/verify_public_release.py`, `scripts/verify_repository_structure.py` | Current publication-tree checks |
 | `R/`, remaining script helpers | Numerical functions and standalone statistical helpers |
 
-Paths in the first column below `src/capsaicin/` refer to modules in that package. Standalone helpers expose functions; their former private-run scheduling commands are retired. Individual analysis inputs cannot be reconstructed from aggregate tables.
+Module filenames without a directory refer to `src/capsaicin/`. Standalone helpers expose functions; their former private-run scheduling commands are retired. Individual analysis inputs cannot be reconstructed from aggregate tables.
 
 The provisional runner still requires a locally frozen execution configuration and an R installation. R interfaces marked unavailable remain unavailable. Use a fresh destination for every analysis or render.

@@ -1,4 +1,4 @@
-"""Rebuild the October 27 aggregate export, with no individual-level inference."""
+"""Render a versioned set of reviewed aggregate figures and tables."""
 
 import json
 from pathlib import Path
@@ -8,15 +8,22 @@ from .final_artifacts import load, verify_inputs
 
 
 def export_tables(root, config, destination):
-    destination.mkdir(exist_ok=False)
     sources = config["table_sources"]
-    expected = {f"TableS{i}" for i in range(1, 30)} | {"Table1", "Table2"}
+    main = config["main_tables"]
+    supporting = config["supplement_tables"]
+    expected = {f"Table{i}" for i in range(1, main + 1)} | {
+        f"TableS{i}" for i in range(1, supporting + 1)
+    }
     identities = {Path(name).stem.split("_")[0] for name in sources}
-    if identities != expected or len(sources) != 31:
-        raise ValueError("Expected exactly Table 1-2 and Tables S1-S29")
+    if identities != expected or len(sources) != len(expected):
+        raise ValueError(f"Expected exactly Table 1-{main} and Tables S1-S{supporting}")
+    if any(Path(name).name != name or not name.endswith(".csv") for name in sources):
+        raise ValueError("Invalid table export name")
+    if not set(sources.values()) <= set(config["inputs"]):
+        raise ValueError("All table sources must be declared inputs")
+    verify_inputs(root, {"inputs": list(sources.values())})
+    destination.mkdir(exist_ok=False)
     for name, source in sources.items():
-        if Path(name).name != name or not name.endswith(".csv"):
-            raise ValueError("Invalid table export name")
         shutil.copyfile(root / source, destination / name)
 
 
@@ -37,19 +44,38 @@ def build(root, config_path, output):
     if output.is_relative_to(root / "data/aggregate_sources"):
         raise ValueError("Outputs cannot replace reviewed inputs")
     verify_inputs(root, config)
-    with tempfile.TemporaryDirectory(prefix="capsaicin-aligned-") as directory:
-        stage = Path(directory)
-        for path in (root / config["prior_tables"]).glob("*.csv"):
-            if not path.name.startswith("._"):
-                shutil.copyfile(path, stage / path.name)
-        for name in [
+    prior = Path(config["prior_tables"])
+    plots = [
+        Path(config["plot_inputs"]) / name
+        for name in (
             "bounded_means.csv",
             "marker_distribution.csv",
             "GAMM_reference_curves.json",
-        ]:
-            shutil.copyfile(root / config["plot_inputs"] / name, stage / name)
+        )
+    ]
+    inputs = {Path(source) for source in config["inputs"]}
+    if (
+        not (set(plots) | {Path(source) for source in config["native_pngs"].values()})
+        <= inputs
+    ):
+        raise ValueError("All plot and native image sources must be declared inputs")
+    with tempfile.TemporaryDirectory(prefix="capsaicin-aligned-") as directory:
+        stage = Path(directory)
+        for path in sorted(inputs):
+            if (
+                path.parent == prior
+                and path.suffix == ".csv"
+                and not path.name.startswith("._")
+            ):
+                shutil.copyfile(root / path, stage / path.name)
+        for path in plots:
+            shutil.copyfile(root / path, stage / path.name)
         render(
-            stage, output, names=config["figure_names"], physiological_label="Sensation"
+            stage,
+            output,
+            names=config["figure_names"],
+            physiological_label="Sensation",
+            reporting_labels=config.get("vector_labels"),
         )
     export_tables(root, config, output / "tables")
     metadata = load(output / "metadata.json")
@@ -73,8 +99,9 @@ def build(root, config_path, output):
     lines = [
         "# Aggregate figures and tables",
         "",
-        "Numbering follows the October 27, 2026 revision.",
-        "Four main figures, six supporting figures, two main tables and 29 supporting tables.",
+        f"Numbering follows the {config['target_revision']} revision.",
+        f"{config['main_figures']} main figures, {config['supplement_figures']} supporting figures, "
+        f"{config['main_tables']} main tables and {config['supplement_tables']} supporting tables.",
         "Native PNGs match the supplied document images; editable SVG/PDF plots use the same reviewed aggregates.",
         "",
         "## Figures",
@@ -105,10 +132,15 @@ def build(root, config_path, output):
         "version": config["version"],
         "target_revision": config["target_revision"],
         "analysis_as_of": config["analysis_as_of"],
-        "main_figures": 4,
-        "supplement_figures": 6,
-        "main_tables": 2,
-        "supplement_tables": 29,
+        **{
+            key: config[key]
+            for key in (
+                "main_figures",
+                "supplement_figures",
+                "main_tables",
+                "supplement_tables",
+            )
+        },
         "new_inference": False,
         "individual_records_used": False,
     }

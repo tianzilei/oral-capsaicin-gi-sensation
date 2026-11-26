@@ -11,6 +11,9 @@
 | `cell`, `cell_id`, `test_id` | Model or parameter-set identifier, not a participant key |
 | `people`, `eligible_people`, `n_people` | Target-specific participant count |
 | `blocks`, `n_blocks` | Eligible repeated-observation count |
+| `group_size`, `n` in Table S30 | Participants in the stopping group and participants with the rating or complete five-rating mean |
+| `sample`, `status`, `n` in Table S31 | Recording or model subset, inclusion status and participant count |
+| `*_n`, `*_q1`, `*_median`, `*_q3` in Table S31 | Available observations and the 25th, 50th and 75th percentiles for the named measure |
 | `beta`, standard errors, interval endpoints | Coefficient and uncertainty on the table's stated scale |
 | `p_CR1`, `p_CR2_R`, `q_*` | Estimator-specific tests and separately defined multiplicity families |
 | `MC_PRECISION_*` | Precision of resampling quantile calculations |

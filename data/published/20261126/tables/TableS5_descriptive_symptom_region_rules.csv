@@ -1,0 +1,11 @@
+rule,required_all,required_any,required_region_any,supportive_symptoms,supportive_regions,count,denominator_people,proportion
+Rule 1 · Heartburn or acid regurgitation,,heartburn; acid regurgitation,epigastrium,belching; nausea,right hypochondrium; left hypochondrium,0,204,0.0
+Rule 2 · Belching,,belching,epigastrium,acid regurgitation; bloating,right hypochondrium; left hypochondrium; umbilical,1,204,0.004901960784313725
+Rule 3 · Nausea or vomiting,,nausea; vomiting,epigastrium,loss of appetite; abdominal pain,right hypochondrium; left hypochondrium; umbilical,1,204,0.004901960784313725
+Rule 4 · Loss of appetite or nausea,,loss of appetite; nausea,epigastrium,belching; bloating; acid regurgitation; abdominal distension,right hypochondrium; left hypochondrium; umbilical,1,204,0.004901960784313725
+Rule 5 · Abdominal pain or heartburn,,abdominal pain; heartburn,epigastrium,nausea; belching; acid regurgitation; bloating,right hypochondrium; left hypochondrium,0,204,0.0
+"Rule 6 · Abdominal pain with bloating, tenesmus or distension",abdominal pain,bloating; tenesmus; abdominal distension,umbilical; hypogastrium; right lumbar; left lumbar,,right inguinal; left inguinal,28,204,0.13725490196078433
+Rule 7 · Bloating or distension,,bloating; abdominal distension,umbilical; epigastrium; hypogastrium,abdominal pain,right lumbar; left lumbar,64,204,0.3137254901960784
+Rule 8 · Tenesmus,,tenesmus,hypogastrium; right inguinal; left inguinal,abdominal pain; bloating; abdominal distension,umbilical,9,204,0.04411764705882353
+"Rule 9 · Abdominal pain, nausea or vomiting",,abdominal pain; nausea; vomiting,right hypochondrium; epigastrium,loss of appetite,left hypochondrium,86,204,0.4215686274509804
+Rule 10 · Palpitations or irritability,,palpitations; irritability,epigastrium; umbilical; hypogastrium,,,22,204,0.10784313725490197

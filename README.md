@@ -1,8 +1,15 @@
-# Capsaicin response analysis
+# Oral Capsaicin GI Sensation
 
-Python and R implementations for longitudinal sensation scores, functional trajectories, participant-level validation and exploratory physiological features. The public tree contains reusable methods, parameter examples, synthetic fixtures and aggregate figures/tables. Article drafts and individual records are kept separately.
+`oral-capsaicin-gi-sensation` contains Python and R code for analyzing gastrointestinal sensation ratings after oral capsaicin under symptom-based stopping rules. The repository covers recorded score trajectories, functional variation, participant-level prediction and exploratory physiological associations. It includes aggregate figures and tables, method configurations and synthetic fixtures.
 
 ## Start here
+
+```sh
+git clone https://github.com/tianzilei/oral-capsaicin-gi-sensation.git
+cd oral-capsaicin-gi-sensation
+```
+
+Run these commands from the repository root.
 
 ```sh
 python run.py doctor
@@ -15,13 +22,13 @@ The demo and input-format checks use the Python standard library. Install `requi
 
 ## Aggregate output
 
-The [current export](data/published/20261027/README.md) contains four main figures, six supporting figures, two main tables and 29 supporting tables. [Earlier exports](docs/artifact_alignment.md) retain their own numbering. Native PNGs and numerical estimates are retained; model identifiers use descriptive serial labels where needed.
+The [current export](data/published/20261126/README.md) contains four main figures, six supporting figures, two main tables and 31 supporting tables. The PNGs match the images embedded in the November 26 documents. Tables S30 and S31 describe early ratings by stopping status and participant subsets for physiological recording and modeling. [Earlier exports](docs/artifact_alignment.md) retain their own numbering.
 
 ```sh
 python scripts/build_final_artifacts.py --output NEW_DIRECTORY
 ```
 
-Rendering reads public aggregates and creates a new destination. It performs no fitting or resampling. Input paths are confined to the repository. Vector appearance may depend on package and font versions.
+Rendering copies the reviewed tables and PNGs and generates editable figures from public aggregates. Use a new output directory. The [reproduction guide](docs/reproducibility.md) also describes how to regenerate the November descriptive tables from controlled inputs.
 
 ## Methods and interfaces
 
