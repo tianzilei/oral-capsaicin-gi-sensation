@@ -2,7 +2,11 @@
 
 Run the commands below from the root of the [oral-capsaicin-gi-sensation repository](../README.md).
 
-## Public aggregate rendering
+## Psychophysiology v10.01
+
+The [December guide](psychophysiology.md) covers the 14 figures, main tables, supporting workbook, analysis interfaces and synthetic checks.
+
+## October and November aggregate rendering
 
 Install the package versions listed in `dependencies/requirements-rendering.txt`, then run:
 

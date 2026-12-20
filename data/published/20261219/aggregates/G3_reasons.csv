@@ -1,0 +1,6 @@
+﻿reason,count
+eligible_both,135
+less_than_600s,10
+coverage_failure_HbO_only,4
+coverage_failure_HbR_only,4
+coverage_failure_both,24

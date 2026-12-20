@@ -1,3 +1,5 @@
 # Preserve numerical table and image bytes across platforms.
 * -text
 *.svg whitespace=-trailing-space
+*.pdf binary
+*.xlsx binary

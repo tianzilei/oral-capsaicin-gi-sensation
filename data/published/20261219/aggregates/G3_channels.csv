@@ -1,0 +1,5 @@
+﻿group,Hb,n,qualified_channels_q25,qualified_channels_median,qualified_channels_q75,qualified_all42,any_group_fails_with_full_time
+Hb135,HbO,135,40.0,41.0,42.0,58,0
+Hb135,HbR,135,41.0,41.0,42.0,64,0
+GridFail42,HbO,42,18.5,36.0,39.0,2,28
+GridFail42,HbR,42,17.0,36.0,39.0,1,28

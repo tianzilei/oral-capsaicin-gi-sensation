@@ -1,0 +1,5 @@
+Measure,Complete HR (n = 103),Others (n = 32),Difference [95% interval],SMD
+Minute 1 (points),3.1165,2.3125,"0.8040 [0.0008, 1.5340]",0.406
+10-minute mean (points),3.7359,3.9375,"−0.2016 [−0.7762, 0.3248]",−0.132
+Slope (points/min),−0.0434,0.0769,"−0.1203 [−0.2725, 0.0369]",−0.334
+Block change (points),−0.3534,0.3000,"−0.6534 [−1.4922, 0.1954]",−0.336

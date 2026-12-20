@@ -1,0 +1,7 @@
+n,Comparison,Gain or difference in percentage points [95% interval]
+103,Mean HbO gain without HR (T → O),"3.39 [−1.15, 8.47]"
+103,Mean HbO gain with HR (H → HO),"2.28 [−1.76, 6.90]"
+103,With HR minus without HR,"−1.11 [−2.78, 0.24]"
+135,Linear component of T → O,"4.67 [0.14, 9.78]"
+135,Remainder component of T → O,"0.28 [−1.39, 1.69]"
+135,Linear minus remainder,"4.39 [−0.44, 10.48]"

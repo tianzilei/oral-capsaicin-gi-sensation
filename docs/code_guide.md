@@ -3,6 +3,8 @@
 | Location | Supported role |
 | --- | --- |
 | `run.py`, `src/capsaicin/cli.py` | Environment information, aggregate inventory, synthetic demo and wide-table validation |
+| `coherence/`, `R/coherence.R` | [Within-month comparisons, component analysis and concurrent reconstruction](psychophysiology.md) |
+| `scripts/psychophysiology/build.py` | December figures, tables and workbook verification |
 | `contracts.py`, `qc.py`, `stopping.py` | Input tokens, observation counts and adjacent-time summaries |
 | `analysis.py`, `R/vas_models.R` | Explicitly provisional working-model execution with local inputs |
 | `completion.py`, `science_completion.py`, `variability.py` | Finite changes, fixed-effect sufficient statistics and variability calculations |

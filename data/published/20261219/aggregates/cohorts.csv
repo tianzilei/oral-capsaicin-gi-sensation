@@ -1,0 +1,5 @@
+﻿subset,n,female,observed20,Hb_file,acq_file,both_files,eligible_Hb_grid,eligible_HR_grid,missing_Hb_file,Hb_present_incomplete,missing_acq_file,acq_present_HR_incomplete
+all,215,125,56,184,140,135,136,132,31,48,75,8
+complete GI,206,119,56,177,138,133,135,132,29,42,68,6
+complete GI+Hb,135,77,39,135,104,104,135,103,0,0,31,1
+complete GI+Hb+HR,103,61,27,103,103,103,103,103,0,0,0,0

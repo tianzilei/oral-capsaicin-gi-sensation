@@ -1,0 +1,4 @@
+﻿group,n,task_any,task10,sidecar,equal_counts,first_match_0p1s,consistent1,first10_ok,task_gaps,gap60,gap120,gap180,late_mark,count_active,first_task_min,first_task_q25,first_task_median,first_task_q75,first_task_max
+all_optical,184,183,172,182,150,182,150,116,2422,2322,99,1,5,2,0.0,2.8815,5.1,8.6445,118.116
+Hb135,135,134,134,134,109,134,109,90,1878,1800,77,1,2,1,0.0,2.86875,5.1,8.16,118.116
+HR103,103,102,102,102,93,102,93,73,1454,1401,52,1,2,1,0.0,2.61375,4.182,7.5735,64.872

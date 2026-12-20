@@ -20,9 +20,25 @@ python run.py plan
 
 The demo and input-format checks use the Python standard library. Install `requirements.txt` for the numerical methods and graphics; install `requirements-dev.txt` for developer checks.
 
-## Aggregate output
+## Psychophysiology v10.01
 
-The [current export](data/published/20261126/README.md) contains four main figures, six supporting figures, two main tables and 31 supporting tables. The PNGs match the images embedded in the November 26 documents. Tables S30 and S31 describe early ratings by stopping status and participant subsets for physiological recording and modeling. [Earlier exports](docs/artifact_alignment.md) retain their own numbering.
+The [December 19 export](data/published/20261219/README.md) covers within-month pairing, temporal components, heart-rate adjustment and held-out-month reconstruction. It includes five main figures, two main tables and all supporting displays.
+
+- [Supporting figures S1–S9 with legends (PDF)](data/published/20261219/Supporting_Information_1_Figures.pdf)
+- [Supporting tables S1–S14 (XLSX)](data/published/20261219/Supporting_Information_2_Tables.xlsx) and [82 source CSVs by section](data/published/20261219/index.md)
+- [Main tables and all figures (PDF)](data/published/20261219/Figures_and_main_tables.pdf)
+- [Python estimators](src/capsaicin/coherence/), [R checks](R/coherence.R) and [reproduction guide](docs/psychophysiology.md)
+
+```sh
+python -m pip install -r dependencies/requirements-psychophysiology.txt
+python scripts/psychophysiology/build.py --output NEW_DIRECTORY
+```
+
+The builder uses public aggregate inputs. Individual trajectories and source recordings remain restricted.
+
+## November 26 export
+
+The [November export](data/published/20261126/README.md) contains four main figures, six supporting figures, two main tables and 31 supporting tables. The PNGs match the images embedded in the November 26 documents. Tables S30 and S31 describe early ratings by stopping status and participant subsets for physiological recording and modeling. [Earlier exports](docs/artifact_alignment.md) retain their own numbering.
 
 ```sh
 python scripts/build_final_artifacts.py --output NEW_DIRECTORY
@@ -39,7 +55,7 @@ Rendering copies the reviewed tables and PNGs and generates editable figures fro
 - [Physiological models](docs/physiology_20261017.md) describe the standalone numerical API.
 - [Data handling](docs/data_privacy.md) describes restricted records and export requirements.
 
-Random streams use the `logical-stream-v2` rule documented in [reproduction](docs/reproducibility.md). New resampling runs use this rule; retained historical aggregate results were not recomputed. Legacy private-run scheduling, recovery and content-signature inventories are outside the supported public interface.
+The distributed analysis modules use the `logical-stream-v2` rule documented in [reproduction](docs/reproducibility.md). The psychophysiology routines retain their [archived randomization settings](docs/psychophysiology.md#archived-randomization-settings). Legacy private-run scheduling, recovery and content-signature inventories are outside the supported public interface.
 
 ## Verify a change
 
