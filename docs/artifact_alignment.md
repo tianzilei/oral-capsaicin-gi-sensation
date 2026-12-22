@@ -1,17 +1,22 @@
-# Aggregate artifact layouts
+# Evidence map
 
-| Export directory | Figures | Tables |
+Use the [section index](../data/published/20261219/index.md) to match each identifier to a worksheet address and a CSV. A section's role describes its use in this analysis. The analyses were developed after data collection.
+
+| Claim or check | Display | Source and calculation |
 | --- | --- | --- |
-| [20261219](../data/published/20261219/README.md) | Five main and nine supporting | Two main and 14 supporting, with 82 sections |
-| [20261126](../data/published/20261126/README.md) | Four main and six supporting | Two main and 31 supporting |
-| [20261027](../data/published/20261027/README.md) | Four main and six supporting | Two main and 29 supporting |
-| `data/published/20261023` | Four main and six supporting | Three main and 20 supporting |
-| `data/published/20261004` | Historical layout | Historical layout |
+| Sample formation | Table 1, Figures 1 and S1 | S1–S2. Of 215 participants, 206 provided ten ratings. Of those, 135 had complete optical coverage, 29 had no optical file and 42 had incomplete coverage. |
+| Group means and individual correlations | Figure 1B | S2C1–C2. All 135 contribute to mean curves. Three constant rating series have no individual correlation, leaving 132. |
+| Recording times and window choice | Figures S2–S3 | S2–S4 and S6. The first ten nominal minutes define the analysis window. The observation counts extend to minute 20. |
+| Difference between pairings | Figure 2 | S5A. Subtract the same-month peer product from the own product under a shared scaling rule. |
+| Time components | Figures 3 and S4 | S5B and S5D1. Linear and remainder contributions sum to D. S5D2 uses separate norms. S6–S7 cover slope ranks, omission and scaling checks. |
+| Heart-rate adjustment | Figures 4 and S5 | S5A and S12. A same-month peer is available to 102 people. The matched adjustment uses all 103 with complete heart rate. |
+| Spatial and functional comparisons | Figures S6–S8 | S8–S11. Check the sample size, channel group, adjustment and multiplicity family for each comparison. |
+| Held-out reconstruction | Table 2, Figures 5 and S9 | S13–S14. Relative to elapsed time alone, adding mean HbO reduced MSE by 4.94% and RMSE by 0.034 rating points among 135 participants. |
 
-The 20261126 configuration uses the November document images and the numbered aggregate tables. Tables S4 and S5 use descriptive co-reporting labels. Table S6 adds Spearman correlations between the first two component scores and the maximum observed rating among complete 10-minute recordings. Table S30 groups early ratings by the first recorded stopping code or a complete 20-minute recording. Table S31 compares the included and excluded subsets of the rating cohort for recording selection and model support.
+## Comparing model gains
 
-Current public tables use aggregate model labels and omit signatures derived from individual observation support. The 161-test and 54-test physiological analyses retain their separate adjustment families.
+Table 2A uses the preceding model's mean squared error (MSE). For the 103 participants with heart rate, the incremental HbO gain after including heart rate is 2.30%. Table 2B and Figure 4C express both gains as percentages of the time-only MSE. On that scale the gain is 2.28 percentage points with heart rate and 3.39 without it. Their paired difference is −1.11 percentage points.
 
-In the October and November layouts, main Table 2 reports future-score errors, Table S16 reports early group recovery, and Table S1 defines the analysis subsets.
+The projected components in Table 2B partition a single set of held-out errors. Table 2C refits models after detrending. Both comparisons use concurrent measurements. A held-out participant's mean rating defines the target and is excluded from fitting.
 
-Earlier directories preserve their numbering. The separate physiological comparison families and estimator columns are not combined. Cleanup may remove non-numerical provenance fields and relabel opaque model identifiers; it does not change estimates, intervals, counts or p/q values.
+See the [study estimators and resampling settings](coherence.md) and [all display files](../data/published/20261219/README.md).

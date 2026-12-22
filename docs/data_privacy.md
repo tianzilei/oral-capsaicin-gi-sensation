@@ -1,5 +1,7 @@
 # Restricted data handling
 
+The study shares summary tables and analysis code. Requests for individual ratings and physiological recordings go to the lead contact. Access requires ethics approval, compatibility with participant consent and a signed data-use agreement.
+
 Individual ratings, symptom records, source signals, identity mappings and free text belong in controlled storage outside the publication tree. Exact trajectories and demographic combinations can remain identifying after direct identifiers are removed.
 
 The export utility creates random identifiers, keeps linked records consistent within one export, shuffles rows and refuses an existing destination. Explicit field selection excludes free text and source links. Keep its identity mapping separately from any sharing copy. Pseudonymized records are restricted records.

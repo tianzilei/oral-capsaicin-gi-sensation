@@ -81,11 +81,9 @@ def build(paths, config_path, output):
     ).strip()
     output.mkdir(mode=0o700)
     try:
-        early.to_csv(output / "TableS30_early_ratings.csv", index=False, mode="x")
-        inclusion.to_csv(
-            output / "TableS31_physiology_inclusion.csv", index=False, mode="x"
-        )
-        write_rows(output / "TableS6_FPCA_redundancy.csv", base + correlations)
+        early.to_csv(output / "early_ratings.csv", index=False, mode="x")
+        inclusion.to_csv(output / "physiology_inclusion.csv", index=False, mode="x")
+        write_rows(output / "fpca_correlations.csv", base + correlations)
         manifest = {
             "created_utc": datetime.now(timezone.utc).isoformat(),
             "code_revision": revision,
@@ -120,14 +118,15 @@ if __name__ == "__main__":
         "eligible-blocks",
     ):
         parser.add_argument(f"--{option}", type=Path, required=True)
-    previous = ROOT / "data/published/20261027/tables"
     parser.add_argument(
         "--population-flow",
         type=Path,
-        default=previous / "TableS19_physiology_population_flow.csv",
+        default=ROOT / "data/aggregate_sources/20261027/physiology_population_flow.csv",
     )
     parser.add_argument(
-        "--base-fpca-table", type=Path, default=previous / "TableS6_FPCA_redundancy.csv"
+        "--base-fpca-table",
+        type=Path,
+        default=ROOT / "data/aggregate_sources/method_inputs/FPCA_redundancy.csv",
     )
     parser.add_argument(
         "--config",

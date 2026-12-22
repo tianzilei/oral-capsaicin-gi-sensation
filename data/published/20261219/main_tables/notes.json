@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Participant characteristics and availability of optical and heart rate data",
+    "sections": [
+      {
+        "id": "T1A",
+        "heading": "A. Nested analysis samples",
+        "note": "Continuous variables are medians (interquartile ranges). Counts at minutes 10 and 20 refer to participants with an observed rating. Percentages use the column total. Each column after enrollment is a subset of the preceding column."
+      },
+      {
+        "id": "T1B",
+        "heading": "B. Mutually exclusive groups among the 206 participants with ten ratings",
+        "note": "Complete imaging required ten ratings and ten usable windows in all 11 groups for both hemoglobin signals. The remaining participants had no file or incomplete coverage. Block change is the mean of minutes 6-10 minus the mean of minutes 1-5."
+      },
+      {
+        "id": "T1C",
+        "heading": "C. Heart rate availability among the 135 participants with complete imaging",
+        "note": "Sections B and C show group means for continuous measures. Differences in C subtract the mean for the other 32 participants from the mean for those with complete HR data. Intervals are pointwise. Of the 32, 31 lacked an electrophysiology file and one had incomplete HR coverage."
+      }
+    ],
+    "footnote": "The rating scale ranges from 0 to 10. The first minute is the first observation. BMI, body mass index. HR, heart rate. SMD, standardized mean difference. See Figure S1 and Tables S1 and S2."
+  },
+  {
+    "title": "Reconstruction of discomfort trajectories in held-out months",
+    "sections": [
+      {
+        "id": "T2A",
+        "heading": "A. Model comparisons for participant-centered ratings",
+        "note": "Each model includes a separate intercept for each minute (T). O adds mean oxygenated hemoglobin, H adds heart rate (HR), R adds mean deoxygenated hemoglobin and S adds 22 channel-group deviations. For 103 participants the parallel T → O comparison shares the T baseline with T → H. RMSE refers to the expanded model or the reference on rows marked T. Each of eight months was held out in turn. Intervals use participant resampling within months and model refitting. Dashes indicate no comparison."
+      },
+      {
+        "id": "T2B",
+        "heading": "B. Paired contrasts using time-only MSE as the common reference",
+        "note": "A divides each error reduction by the preceding model's MSE. B uses time-only MSE within each sample. Thus, adding mean HbO after HR gives 2.30% in A and 2.28 percentage points in B. The last three rows in B project the same held-out errors onto the linear direction and its orthogonal remainder. For 135 participants, T → O reduced RMSE by 0.034 points (95% interval 0.002 to 0.070). All differences use unrounded values."
+      },
+      {
+        "id": "T2C",
+        "heading": "C. Separate fits with and without linear detrending (135 participants)",
+        "note": "C uses the time-only MSE of each refitted task. One-sided within-month permutation tests (9,999 permutations, Holm adjustment over two tests) compare the observed gains with shuffled pairings. Intervals describe precision conditional on the observed months. B and C use 4,999 participant bootstrap refits stratified by month."
+      }
+    ],
+    "footnote": "MSE, mean squared error. RMSE, root mean squared error. HbO, oxygenated hemoglobin. Positive reductions indicate improvement. Held-out rating means define the centered target only and are excluded from model inputs. Tables S13 and S14 give additional comparisons."
+  }
+]

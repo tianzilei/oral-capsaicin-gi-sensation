@@ -1,4 +1,4 @@
-"""Synthetic checks for the psychophysiology estimators."""
+"""Synthetic checks for the temporal coherence estimators."""
 
 import sys
 import unittest

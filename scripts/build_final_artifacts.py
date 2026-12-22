@@ -2,6 +2,7 @@
 
 import argparse
 from pathlib import Path
+import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -16,10 +17,18 @@ if __name__ == "__main__":
     parser.add_argument(
         "--config",
         type=Path,
-        default=ROOT / "config/aligned_artifacts_20261126_v1.json",
+        help="Optional custom rendering configuration for the general export library",
     )
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
+    if args.config is None:
+        command = [
+            sys.executable,
+            str(ROOT / "scripts/coherence/build.py"),
+            "--output",
+            str(args.output),
+        ]
+        raise SystemExit(subprocess.call(command))
     config = load(args.config)
     build = aligned_build if "table_sources" in config else historical_build
     build(ROOT, args.config, args.output)

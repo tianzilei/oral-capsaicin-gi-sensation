@@ -4,6 +4,7 @@ The library supports exploratory analysis of repeated numerical ratings. An anal
 
 | Domain | Implemented calculations |
 | --- | --- |
+| Temporal coherence | Same-month pairing, trend and residual decomposition, matched heart-rate adjustment and concurrent reconstruction with held-out months |
 | Observation support | Minute-specific counts, stopping markers, paired/common-observer decompositions and early ratings by eventual stopping status |
 | Finite changes | Complete-interval changes, rates and increasing/decreasing/unchanged proportions |
 | Functional variation | Complete and sparse functional analyses, reconstruction, stability and peak-score correlations |

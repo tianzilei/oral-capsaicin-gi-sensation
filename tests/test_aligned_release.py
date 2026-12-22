@@ -1,13 +1,10 @@
 """Protect complete current numbering, estimators and output isolation."""
 
-import importlib.util
 import json
-import os
 from pathlib import Path
 import sys
 import tempfile
 import unittest
-from unittest.mock import patch
 
 import numpy as np
 import pandas as pd
@@ -20,33 +17,37 @@ from capsaicin.aligned_artifacts import export_tables
 
 class AlignedReleaseTests(unittest.TestCase):
     def test_complete_numbering_and_byte_preservation(self):
-        for release, count in (("20261027", 31), ("20261126", 33)):
-            with (
-                self.subTest(release=release),
-                tempfile.TemporaryDirectory() as directory,
-            ):
-                config = json.loads(
-                    (ROOT / f"config/aligned_artifacts_{release}_v1.json").read_text()
-                )
-                destination = Path(directory) / "tables"
-                export_tables(ROOT, config, destination)
-                self.assertEqual(len(list(destination.glob("*.csv"))), count)
-                for name, source in config["table_sources"].items():
-                    self.assertEqual(
-                        (destination / name).read_bytes(), (ROOT / source).read_bytes()
+        # Exercise both numbering ranges using explicitly synthetic source rows.
+        for count in (29, 31):
+            with self.subTest(count=count), tempfile.TemporaryDirectory() as directory:
+                root = Path(directory)
+                keys = ["1", "2"] + [f"S{k}" for k in range(1, count + 1)]
+                mapping = {f"Table{k}_example.csv": f"synthetic_{k}.csv" for k in keys}
+                for number, name in enumerate(mapping.values(), 1):
+                    (root / name).write_bytes(
+                        f"n,mean\\r\\n{number},1.20\\r\\n".encode()
                     )
-
-                sources = dict(config["table_sources"])
-                sources.pop("TableS28_common_support_timing_all432.csv")
+                config = {
+                    "main_tables": 2,
+                    "supplement_tables": count,
+                    "table_sources": mapping,
+                    "inputs": list(mapping.values()),
+                }
+                destination = root / "tables"
+                export_tables(root, config, destination)
+                self.assertEqual(len(list(destination.glob("*.csv"))), len(keys))
+                for name, source in mapping.items():
+                    self.assertEqual(
+                        (destination / name).read_bytes(), (root / source).read_bytes()
+                    )
                 with self.assertRaisesRegex(ValueError, "exactly"):
                     export_tables(
-                        ROOT,
-                        {**config, "table_sources": sources},
-                        Path(directory) / "incomplete",
+                        root,
+                        {**config, "supplement_tables": count + 1},
+                        root / "incomplete",
                     )
-                config["inputs"] = []
                 with self.assertRaisesRegex(ValueError, "declared inputs"):
-                    export_tables(ROOT, config, Path(directory) / "undeclared")
+                    export_tables(root, {**config, "inputs": []}, root / "undeclared")
 
     def test_synthetic_cluster_covariance_and_multiplicity(self):
         from capsaicin import physiology as module
@@ -102,8 +103,10 @@ class AlignedReleaseTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "existing"
             output.mkdir()
+            config = Path(directory) / "synthetic.json"
+            config.write_text(json.dumps({}))
             with self.assertRaises(FileExistsError):
-                build(ROOT, ROOT / "config/aligned_artifacts_20261027_v1.json", output)
+                build(ROOT, config, output)
 
 
 if __name__ == "__main__":

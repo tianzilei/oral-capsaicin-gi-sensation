@@ -28,11 +28,9 @@ class FinalArtifactTests(unittest.TestCase):
                 verify_inputs(root, {"inputs": ["../outside.csv"]})
 
     def test_recognition_does_not_substitute_balanced_accuracy(self):
-        config = load(ROOT / "config/final_artifacts_20261023_v1.json")
         rows = read_rows(
             ROOT
-            / config["prior_tables"]
-            / "TableS10_partition_recovery_and_baseline.csv"
+            / "data/aggregate_sources/method_inputs/partition_recovery_and_baseline.csv"
         )
         altered = [
             {**row, "median": "0.001"}
@@ -45,20 +43,20 @@ class FinalArtifactTests(unittest.TestCase):
             early_recognition([row for row in rows if row["prefix"] != "8.0"])
 
     def test_conflicting_reference_group_sizes_are_rejected(self):
-        config = load(ROOT / "config/final_artifacts_20261023_v1.json")
         rows = load(
-            ROOT / config["prior_aggregates"] / "python_remaining/cluster_summary.json"
+            ROOT
+            / "data/aggregate_sources/20261004"
+            / "python_remaining/cluster_summary.json"
         )
         contradictory = {**rows[0], "reference_cluster_sizes": [1, 1]}
         with self.assertRaisesRegex(ValueError, "disagree"):
             group_sizes(rows + [contradictory])
 
     def test_rule_definitions_are_not_executed_and_zero_counts_survive(self):
-        config = load(ROOT / "config/final_artifacts_20261023_v1.json")
         rows = read_rows(
-            ROOT / config["prior_tables"] / "TableS2_recorded_codes_all139.csv"
+            ROOT / "data/aggregate_sources/method_inputs/recorded_codes_all139.csv"
         )
-        code = (ROOT / config["rule_definitions"]).read_text()
+        code = (ROOT / "resources/legacy_codebook/analysis/rome_rules.py").read_text()
         result = symptom_rules(
             code + '\nraise RuntimeError("must not execute")\n', rows
         )
@@ -68,11 +66,12 @@ class FinalArtifactTests(unittest.TestCase):
         self.assertEqual(int(zero["denominator_people"]), 204)
 
     def test_final_budgets_are_distinct_from_historical_plans(self):
-        config = load(ROOT / "config/final_artifacts_20261023_v1.json")
-        rows = read_rows(ROOT / config["prior_tables"] / "TableS1_all18_modules.csv")
+        rows = read_rows(ROOT / "data/aggregate_sources/20261004/all_18_modules.csv")
         final = {
             row["module_id"]: row
-            for row in module_table(ROOT, rows, config["module_reporting"])
+            for row in module_table(
+                ROOT, rows, load(ROOT / "config/module_reporting.json")
+            )
         }
         self.assertEqual(float(final["U07"]["historical_planned_replicates"]), 20000)
         self.assertEqual(

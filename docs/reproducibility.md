@@ -2,25 +2,24 @@
 
 Run the commands below from the root of the [oral-capsaicin-gi-sensation repository](../README.md).
 
-## Psychophysiology v10.01
+## Study displays and estimator checks
 
-The [December guide](psychophysiology.md) covers the 14 figures, main tables, supporting workbook, analysis interfaces and synthetic checks.
+The [reproduction guide](coherence.md) covers the 14 figures, two main tables, indexed workbook, analysis interfaces and synthetic checks. [Find a reported result](artifact_alignment.md) by population, outcome or figure number.
 
-## October and November aggregate rendering
-
-Install the package versions listed in `dependencies/requirements-rendering.txt`, then run:
+Run the following checks from the repository root. Supply a fresh path for each output directory.
 
 ```sh
-python scripts/build_final_artifacts.py --output NEW_DIRECTORY
+python run.py doctor
+python run.py demo --output ../synthetic-demo
+python run.py inventory
+python run.py plan
 ```
 
-The default configuration is `config/aligned_artifacts_20261126_v1.json`. Its `inputs` list identifies allowed source files, `table_sources` maps output tables, and `native_pngs` maps retained images. The renderer refuses existing destinations and external input paths. Source CSVs are copied without numerical rounding. Editable SVG/PDF output is generated from retained aggregates. Output records describe versions, counts and plotting settings.
-
-Use `--config` with `config/aligned_artifacts_20261027_v1.json` or `config/final_artifacts_20261023_v1.json` to render an earlier layout. Historical 20261004 files are retained as aggregate artifacts; the former private-bundle rendering launcher is retired.
+The inventory counts aggregate files. The plan describes the general method library. The [study index](../data/published/20261219/index.md) identifies the inputs that support the ten-minute analysis. Other method inputs under `data/aggregate_sources` serve independent analysis routines and regression checks.
 
 ## Controlled-input descriptions
 
-Use [the descriptive configuration](../config/descriptive_reporting_20261126_v1.json) and the recorded Python dependencies to regenerate Tables S6, S30 and S31. The command writes the three aggregate CSVs plus a separate provenance record in a new directory outside this repository.
+Use [the descriptive configuration](../config/descriptive_reporting_20261126_v1.json) and the recorded Python dependencies to calculate peak-score correlations, early ratings and physiological inclusion summaries. The command writes `early_ratings.csv`, `physiology_inclusion.csv`, `fpca_correlations.csv` and a separate provenance record in a new directory outside this repository.
 
 ```sh
 python scripts/build_descriptive_tables.py \
@@ -32,7 +31,7 @@ python scripts/build_descriptive_tables.py \
   --output NEW_CONTROLLED_DIRECTORY
 ```
 
-The cohort file uses the wide rating contract with `ID`, `Sex`, `Age` and `BMI`. The score file must contain `subject_id`, `X1` and `X2` from the reference fit on the complete minutes 1–10. The recording lists use `person_id`. Supply the nominal ECG and Hb model rows after the rating/window eligibility and quality checks, with `roi`, `metric`, `person_id` and `block`. The command requires two distinct blocks per participant and target and checks final participant and block counts against Table S19. The retained Table S6 provides the historical correlations to which the maximum-score rows are appended.
+The cohort file uses the wide rating contract with `ID`, `Sex`, `Age` and `BMI`. The score file must contain `subject_id`, `X1` and `X2` from the reference fit on the complete minutes 1–10. The recording lists use `person_id`. Supply the nominal ECG and Hb model rows after the rating/window eligibility and quality checks, with `roi`, `metric`, `person_id` and `block`. The command requires two distinct blocks per participant and target and checks final participant and block counts against the population flow input. The base FPCA input provides the historical correlations to which the maximum-score rows are appended.
 
 Keep the run provenance with the controlled inputs. It records hashes of the inputs and configuration, code revision and software versions. The public export reads the retained aggregates and requires no controlled files.
 

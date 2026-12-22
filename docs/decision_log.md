@@ -1,7 +1,7 @@
 # Maintenance decisions
 
-The October 30, 2026 cleanup removes content-signature inventories, algorithms, metadata fields and dependent private-run recovery interfaces from the publication tree. Randomized numerical methods use the documented `logical-stream-v2` scheme. Existing aggregate numerical results are retained.
+The display directory uses a single numbering scheme for 5 main figures, 9 supplemental figures, 2 main tables and 14 supplemental tables. V8 preserves the v10.01 aggregate data and updates display files, headings, legends and the workbook index.
 
-Documentation now describes supported software interfaces and aggregate files. Draft article prose, draft-title metadata and document-alignment logs are excluded. Source-selection and scientific-readiness contracts remain explicit.
+The method library retains supporting numerical inputs separately from the study displays. New distributed work uses the documented logical-stream-v2 scheme. The study routines keep the archived generator settings in the [reproduction guide](coherence.md).
 
-This work is a local repository update. Existing Git history and remote refs are unchanged. New analysis runs require explicit inputs and a new output destination.
+See [maintenance scope](history_cleanup.md) for what the current-tree checks cover.

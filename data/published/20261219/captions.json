@@ -1,0 +1,266 @@
+{
+  "main": [
+    {
+      "title": "Group trajectories and individual correlations during the oral capsaicin challenge",
+      "panels": [
+        "(A) Participants rated gastrointestinal discomfort on a 0–10 scale at minutes 1–10 after taking the capsule with water. Points show means and bands show interquartile ranges across 135 participants after subtracting each participant’s ten-minute mean. Oxygenated (HbO) and deoxygenated (HbR) hemoglobin are equal-weight averages of 11 channel groups, multiplied by 1,000 for display.",
+        "(B) Group r correlates ten pairs of group means. Histograms and medians summarize individual Pearson correlations from 132 participants. Three constant rating trajectories contributed to group means and pairing analyses but had undefined individual correlations. Minutes are repeated observations on separate device clocks (Figures S1–S3 and Tables S1–S3)."
+      ]
+    },
+    {
+      "title": "Comparison of each optical trajectory with the participant’s own ratings and those of same-month peers",
+      "panels": [
+        "(A) We centered each ten-point series within the participant and divided it by the pooled root mean square for that measure. We multiplied each scaled signal value by the participant’s scaled rating at the same minute and averaged the ten products. For the reference, we repeated the calculation with each other participant’s ratings from the same month and averaged across peers. We subtracted this peer average from each participant’s own value and averaged the differences across 135 participants to obtain D.",
+        "(B) Each transformation uses a new scale. Bars show pointwise 95% intervals from 4,999 within-month participant bootstrap draws. Peer averages exclude resampled copies of the same participant. Benjamini–Yekutieli (BY) q values cover six two-sided tests with 99,999 within-month permutations of intact trajectories. See Figures S2 and S3 and Tables S4 and S5."
+      ]
+    },
+    {
+      "title": "Linear trends and residual fluctuations in oxygenated hemoglobin and ratings",
+      "panels": [
+        "(A) Contributions from the linear projection (L) and orthogonal remainder (R) sum to D in the optical sample (n = 135). Both components use the same scaling factor as D. Contrasts use unrounded values.",
+        "(B) Bars show the fraction of each measure’s weighted variation along L after removing monthly means at each minute.",
+        "(C) Separate normalization yields the weighted correlation between slope scores, rL, and the weighted cosine of stacked residuals, rR. Weights equal m/(m − 1) for month size m. The sensitivity analysis scaled individual series to unit root mean square before monthly centering. The shift is the scaled minus the original estimate. Panels A and C are exploratory analyses of the same observations.",
+        "(D) Kendall τa compares slope rankings within months. Holm correction covers two hemoglobin signals. Intervals are pointwise 95% intervals from 4,999 participant bootstrap draws stratified by month. See Figures S3 and S4 and Tables S5–S7."
+      ]
+    },
+    {
+      "title": "Heart rate and the association between optical signals and discomfort",
+      "panels": [
+        "(A) Pairing differences for centered signals and ratings require a same-month peer (n = 102). BY adjustment covers all nine comparisons in Figure S5A.",
+        "(B) Complete heart rate (HR) data were available for 103 of the 135 participants in the optical sample. We removed participant means and month-specific minute means, then calculated the correlation of the residuals and the partial correlation adjusted for HR (Equation 4). The change is the adjusted minus the unadjusted correlation in the same participants. This analysis uses whole trajectories.",
+        "(C) The time-only model’s mean squared error is the common reference for the gain from adding mean HbO with and without HR. The month with a single eligible participant contributes no covariance in B but contributes test error in C. Bars show pointwise 95% intervals from 4,999 within-month bootstrap draws, with refitting in C. See Figures S5 and S9 and Tables S5, S12, and S13."
+      ]
+    },
+    {
+      "title": "Reconstruction of person-centered discomfort ratings in held-out months",
+      "panels": [
+        "(A) The time-only model has one intercept per minute. We added mean HbO to reconstruct each concurrent rating relative to the participant’s ten-minute mean (n = 135). Each month was held out once. The diamond pools all test errors. Numbers below the axis indicate participants. Individual reductions in root mean squared error (RMSE) are summarized by their median and interquartile range.",
+        "(B) Test errors from both models were projected onto the linear direction and its remainder without refitting. Contributions are percentage points of the time-only mean squared error (MSE). The interval for their difference includes zero.",
+        "(C) Mean HbR and then 22 channel-group deviations were added sequentially. Each gain uses the preceding model’s MSE. Positive values indicate lower error. Training folds determined residualization, scaling, and penalties. Test ratings were used only to define the centered target. Pointwise 95% intervals condition on eight months, with 4,999 bootstrap refits in A and B and 1,999 in C. See Table 2, Figures S6–S9, and Tables S8–S14."
+      ]
+    }
+  ],
+  "supplemental": [
+    {
+      "title": "Rating availability and selection into the optical and heart rate samples",
+      "related": "Figure 1 and Table 1",
+      "tables": [
+        "S2A1",
+        "S1B",
+        "S1C1–C2"
+      ],
+      "panels": [
+        {
+          "panel": "A",
+          "role": "C",
+          "text": "Of 215 participants, 206 provided ratings at every minute from 1 to 10. Follow-up continued to minute 20. Two consecutive confirmed zeros ended follow-up under rule E. Both zeros count as observed ratings. T marks early termination for intolerable discomfort. Blank keypress fields are recorded separately from confirmed zeros."
+        },
+        {
+          "panel": "B",
+          "role": "S",
+          "text": "Of the 206, 135 had full optical coverage, 29 had no optical file and 42 had partial coverage. Points show the first group minus the second with pointwise 95% intervals. Block change is the mean for minutes 6–10 minus the mean for minutes 1–5."
+        },
+        {
+          "panel": "C",
+          "role": "S",
+          "text": "Standardized differences compare the 103 participants with complete heart rate (HR) data with the other 32 in the optical sample, in that order. BMI denotes body mass index."
+        }
+      ]
+    },
+    {
+      "title": "Recording times and the choice of the first analysis minute",
+      "related": "Figures 1–3",
+      "tables": [
+        "S3A2",
+        "S3B1",
+        "S3D2",
+        "S4A–C"
+      ],
+      "panels": [
+        {
+          "panel": "A",
+          "role": "C",
+          "text": "Of 135 optical recordings, 90 had nine successive marker intervals of 60 ± 2 s and 75 also matched a task log. Among 103 participants with heart rate (HR) data, 94 electrophysiological recordings (ACQ) began within 2 s of the first logged evaluation. Of these, 86 shared a verified log with the optical recording and 61 also met the optical timing criterion. The devices used separate clocks."
+        },
+        {
+          "panel": "B, C",
+          "role": "S",
+          "text": "Open symbols mark recording onset and filled symbols the first task marker. Each row holds participants and channels fixed. Of 133 participants with paired windows, 89 had regular intervals and 74 also had log support. Panel B compares separately normalized linear and residual associations (Δr, Figure 3). Panel C shows the own-minus-peer pairing difference (D, Figure 2) for oxygenated (HbO) and deoxygenated (HbR) hemoglobin."
+        }
+      ]
+    },
+    {
+      "title": "Scale endpoints and the influence of individual minutes on pairing",
+      "related": "Figures 1 and 2",
+      "tables": [
+        "S2A2",
+        "S6C",
+        "S6D1"
+      ],
+      "panels": [
+        {
+          "panel": "A",
+          "role": "C",
+          "text": "Counts at each minute show how often participants rated discomfort at either end of the scale (0 or 10). The optical sample (135) is a subset of the 206 participants with ten ratings."
+        },
+        {
+          "panel": "B",
+          "role": "S",
+          "text": "Dotted lines show the ten-minute pairing difference D for oxygenated (HbO) and deoxygenated (HbR) hemoglobin. Each point omits the indicated minute. The last pair (“1+10”) omits both endpoints, leaving minutes 2–9 and giving D = 0.148 for HbO. Interior omissions leave a gap in the time grid. The full analysis includes three participants with constant ratings."
+        }
+      ]
+    },
+    {
+      "title": "Slope and residual associations by signal, scale and acquisition month",
+      "related": "Figure 3",
+      "tables": [
+        "S5D2",
+        "S6B",
+        "S7A–C"
+      ],
+      "panels": [
+        {
+          "panel": "A",
+          "role": "ES",
+          "text": "The weighted slope correlation r(L) and the cosine similarity of pooled residuals r(R) use separate norms. The exploratory contrast Δr = r(L) − r(R) is shown for oxygenated (HbO) and deoxygenated (HbR) hemoglobin. The paired shift is Δr after unit root mean square (RMS) scaling minus the original Δr. Constant ratings stay at zero before month centering. Intervals are pointwise 95% bootstrap intervals."
+        },
+        {
+          "panel": "B",
+          "role": "C",
+          "text": "Counts compare signs of optical and rating slopes for 135 participants before and after subtracting the monthly mean slopes. “Zero” includes anyone with at least one zero slope."
+        },
+        {
+          "panel": "C",
+          "role": "S",
+          "text": "Each point pools participants from seven months after omitting the month on the horizontal axis. The eight estimates share participants."
+        }
+      ]
+    },
+    {
+      "title": "Heart rate, optical signals and discomfort across two time scales",
+      "related": "Figure 4",
+      "tables": [
+        "S5A",
+        "S12A–C"
+      ],
+      "panels": [
+        {
+          "panel": "A",
+          "role": "C",
+          "text": "Among 102 participants with a same-month peer, the nine pairing differences D form one Benjamini–Yekutieli (BY) family. Two-sided p values use 99,999 within-month permutations."
+        },
+        {
+          "panel": "B",
+          "role": "C",
+          "text": "All 103 participants with complete heart rate (HR) and optical data contribute to the correlations. The paired change subtracts unadjusted r from HR-adjusted r for each transformation. A and B use 4,999 participant bootstrap draws within months."
+        },
+        {
+          "panel": "C",
+          "role": "E",
+          "text": "Spearman ρ relates changes in discomfort to changes in each measure (minutes 6–10 minus 1–5). Sample sizes vary by measure. Oxygenated (HbO) and deoxygenated (HbR) hemoglobin use device-relative units. RR-RMSSD is the root mean square of successive RR differences. The electrogastrography (EGG) fraction is the share of 1–9 cycles/min (cpm) power at 2–4 cpm. Heart rate is in beats/min (bpm). All 95% intervals are pointwise."
+        }
+      ]
+    },
+    {
+      "title": "Channel layout, shared variation and spatial associations with ratings",
+      "related": "Figures 4 and 5",
+      "tables": [
+        "S9A–B2",
+        "S10C1–C2",
+        "S11A–B"
+      ],
+      "panels": [
+        {
+          "panel": "A",
+          "role": "C",
+          "text": "The shared template reproduces the digitizer order for 42 channels. CH14 and CH32 have candidate x coordinates of +1.67 and +3.67 mm. Left and right refer to the largest atlas overlap. Fixed labels agreed with that overlap for 25 channels. CH25 had two matching profiles. The coordinates describe the template."
+        },
+        {
+          "panel": "B",
+          "role": "S",
+          "text": "Points show the share of the within-month sum of squares along the mean axis across 11 groups. One G08 record (CH35) accounts for 48.4% of the original total for deoxygenated hemoglobin (HbR). Checks cap root mean square (RMS) amplitude at three times the group median or scale it to one. HbO denotes oxygenated hemoglobin."
+        },
+        {
+          "panel": "C, D",
+          "role": "E",
+          "text": "For full trajectories in 135 participants, 3 of 22 simultaneous 95% intervals excluded zero before adjustment and 0 of 22 after adjustment for the other ten groups’ mean. Each panel defines a separate family."
+        },
+        {
+          "panel": "E",
+          "role": "E",
+          "text": "Each row gives a separate family for centered curves after heart rate (HR) adjustment in 103 of the 135 participants. Both the sample and the adjustment change from C and D."
+        }
+      ]
+    },
+    {
+      "title": "Single-channel pairing and spatial variance under amplitude scaling",
+      "related": "Figures 2 and 5",
+      "tables": [
+        "S11D1",
+        "S10B1",
+        "S10C2"
+      ],
+      "panels": [
+        {
+          "panel": "A",
+          "role": "E",
+          "text": "At each channel, 112–135 participants had an eligible recording and a same-month peer. The count applies to the pairing difference D for that channel and signal. Horizontal offsets separate oxygenated (HbO) and deoxygenated (HbR) hemoglobin symbols. See Table S10C2 for D under four aggregation rules."
+        },
+        {
+          "panel": "B",
+          "role": "S",
+          "text": "Circles show the variance share along the equal-weight mean axis. Diamonds show the share along the first spatial principal component estimated from the data. Both use the same within-month sum of squares for a given signal and scaling rule. Capping limits the root mean square (RMS) to three times the group median. Unit scaling sets RMS to one."
+        }
+      ]
+    },
+    {
+      "title": "Curve-shape similarity between discomfort and physiological signals",
+      "related": "Figures 3 and 5",
+      "tables": [
+        "S8A",
+        "S8B1–B2",
+        "S8C",
+        "S9A"
+      ],
+      "panels": [
+        {
+          "panel": "A",
+          "role": "E",
+          "text": "The 23 points compare discomfort with 22 optical features and heart rate (HR). Some overlap. Functional principal component analysis (FPCA) gave two unwhitened scores per series. RV measures unsigned similarity between score sets. The screen identified group G06 for oxygenated hemoglobin (HbO, n = 166). HbR denotes deoxygenated hemoglobin. The screen used 9,999 permutations and 999 valid bootstrap draws per feature. Follow-up tests used 99,999 permutations."
+        },
+        {
+          "panel": "B",
+          "role": "E",
+          "text": "The same 139 participants contributed to all four comparisons. The mean of the other ten groups was subtracted from G06 before fitting FPCA to the difference curve. Its RV was 0.0076. Each version used 9,999 permutations and a separate Benjamini–Yekutieli (BY) adjustment across 23 positions. This sample overlaps both the initial screen and the main optical sample."
+        }
+      ]
+    },
+    {
+      "title": "Reconstruction after detrending, changing folds or omitting one month",
+      "related": "Figures 4 and 5 and Table 2",
+      "tables": [
+        "S13B1",
+        "S13C",
+        "S13D2",
+        "S14A–B"
+      ],
+      "panels": [
+        {
+          "panel": "A",
+          "role": "S",
+          "text": "Centered and detrended trajectories from 135 participants were fitted separately. Figure 5B projects errors from one set of predictions. Two one-sided tests used 9,999 within-month permutations of pairings and Holm correction."
+        },
+        {
+          "panel": "B",
+          "role": "S",
+          "text": "Points show 30 fivefold splits by participant (Table S14A). The 103-person models include heart rate (HR). Negative gains indicate higher mean squared error (MSE) than in the preceding model. The range below the plots comes from a separate analysis with held-out months. It gives the gain from adding group deviations after mean oxygenated (HbO) and deoxygenated hemoglobin under four rules (OR to ORS, Table S14B)."
+        },
+        {
+          "panel": "C",
+          "role": "S",
+          "text": "The HbO gain with HR minus the gain without HR uses time-only MSE as the common reference. Omitting the month with one participant leaves 102. In A and C, pointwise 95% intervals use 4,999 bootstrap refits within the observed months."
+        }
+      ]
+    }
+  ]
+}

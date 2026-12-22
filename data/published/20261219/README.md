@@ -1,21 +1,32 @@
-# Psychophysiology v10.01
+# Evidence for the ten-minute analysis
 
-This export covers the temporal alignment of gastrointestinal discomfort ratings, optical hemoglobin signals and heart rate during an oral capsaicin challenge. The main analysis uses nominal minutes 1 through 10.
+The public inputs are whole-sample and subgroup summaries. The files in this directory use one figure and table numbering scheme. The same 82 aggregate CSVs support the v10.01 calculations and the V8 displays.
 
-| File | Contents |
-| --- | --- |
-| [Supporting Information 1](Supporting_Information_1_Figures.pdf) | Nine vector figures S1–S9 with legends |
-| [Supporting Information 2](Supporting_Information_2_Tables.xlsx) | Contents and Tables S1–S14, with 82 sections and 4,255 data rows |
-| [Tables and figures](Figures_and_main_tables.pdf) | Main Tables 1–2 on pages 1–2, Figures 1–5 on pages 3–7 and Figures S1–S9 on pages 8–16 |
-| [Section index](index.md) | One link per section to the source CSV in [aggregates](aggregates/) |
-| [Main table panels](main_tables/) | Six CSVs containing the displayed values and units for Tables 1A–2C |
+## Main figures
 
-Use the [reproduction guide](../../../docs/psychophysiology.md) for the [figure and table scripts](../../../scripts/psychophysiology/), [Python estimators](../../../src/capsaicin/coherence/) and [R checks](../../../R/coherence.R).
+| Figure | Comparison | Supplemental sources |
+| --- | --- | --- |
+| [1](Figure_1.pdf) | Group trajectories and individual correlations | [S1–S3](index.md#s1) |
+| [2](Figure_2.pdf) | Own versus same-month peer products | [S4–S5](index.md#s4) |
+| [3](Figure_3.pdf) | Linear trends, residual variation and rank ordering | [S5–S7](index.md#s5) |
+| [4](Figure_4.pdf) | Heart rate and optical signals | [S5](index.md#s5), [S12](index.md#s12), [S13](index.md#s13) |
+| [5](Figure_5.pdf) | Held-out-month reconstruction error | [S8–S11](index.md#s8), [S13–S14](index.md#s13) |
 
-## Reading the files
+[Panel captions](captions.json) identify the measures, populations and comparisons. The [evidence map](../../../docs/artifact_alignment.md) explains why some panels have different denominators.
 
-Use the section index to look up a CSV. Historical source filenames can refer to earlier table numbers. For example, section S5A uses [TableS03a_pairing.csv](aggregates/TableS03a_pairing.csv). The [layout](layout.json) maps the displayed sections to the input filenames, notes, row counts and display order. The CSVs retain their original numerical precision. The main table panels retain their printed rounding.
+## Main tables
 
-The nested sample counts are 215 enrolled, 206 with ten ratings, 135 with complete imaging and 103 with complete heart rate in that imaging sample. Same-month comparisons in the heart rate subset require a peer, leaving 102 participants. The month numbers are stratum indices. Channel coordinates refer to a common layout. Deletion diagnostics report ranges or group summaries.
+| Table | Panel A | Panel B | Panel C |
+| --- | --- | --- | --- |
+| 1. Samples | [Nested samples](main_tables/T1A.csv) | [Optical coverage](main_tables/T1B.csv) | [Heart-rate coverage](main_tables/T1C.csv) |
+| 2. Reconstruction | [Model comparisons](main_tables/T2A.csv) | [Paired contrasts](main_tables/T2B.csv) | [Separate detrended fits](main_tables/T2C.csv) |
 
-The archive contains aggregate data only. Individual records, identity mappings, recordings, collection logs and participant-level predictions are excluded. The [November export](../20261126/README.md) has a separate numbering scheme and prediction task.
+These six CSVs preserve the displayed precision. Read the [headings and footnotes](main_tables/notes.json) for units, denominators and interval definitions. Source CSVs retain the underlying precision.
+
+## Supplemental evidence
+
+- [Document S1](Document_S1.pdf) contains nine figures, one per page. Each legend identifies the evidence category of each panel.
+- [Tables S1–S14](Tables_S1-S14.xlsx) contains a Contents sheet and 4,255 data rows across 82 sections.
+- The [section index](index.md) links each section to a source file and the matching workbook address. The [layout](layout.json) stores section order, titles, roles, notes and source names.
+
+Use the [reproduction guide](../../../docs/coherence.md) to rebuild displays and check the estimators. The optical measurements refer to a common channel layout. The month labels are recording strata. Individual recordings and raw timing logs remain restricted.

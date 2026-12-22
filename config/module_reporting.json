@@ -1,0 +1,153 @@
+{
+  "U01": {
+    "bootstrap_sources": {
+      "actual_bootstrap_replicates_per_specification": "data/aggregate_sources/20261004/observations/VAS_observation_summary.json"
+    },
+    "result_sources": [
+      "data/aggregate_sources/20261004/observations/VAS_observation_summary.json"
+    ],
+    "method_configurations": [
+      "config/dask_observation_bootstrap_20261003_v2.json"
+    ]
+  },
+  "U02": {
+    "bootstrap_sources": {
+      "actual_bootstrap_replicates_per_specification": "data/aggregate_sources/20261004/R_main/gamm_summary.json"
+    },
+    "result_sources": [
+      "data/aggregate_sources/20261004/R_main/gamm_summary.json"
+    ],
+    "method_configurations": [
+      "config/dask_R_analysis_20261003_v1.json"
+    ]
+  },
+  "U04": {
+    "bootstrap_sources": {
+      "actual_bootstrap_replicates_per_specification": "data/aggregate_sources/20261004/python_remaining/cluster_summary.json"
+    },
+    "result_sources": [
+      "data/aggregate_sources/20261004/python_remaining/cluster_summary.json"
+    ],
+    "method_configurations": [
+      "config/dask_python_remaining_20261003_v1.json"
+    ]
+  },
+  "U06": {
+    "bootstrap_sources": {
+      "actual_bootstrap_replicates_per_specification": "data/aggregate_sources/20261004/variability/U06_variability_summary.json"
+    },
+    "result_sources": [
+      "data/aggregate_sources/20261004/variability/U06_variability_summary.json"
+    ],
+    "method_configurations": [
+      "config/dask_variability_bootstrap_20261003_v2.json"
+    ]
+  },
+  "U07": {
+    "bootstrap_sources": {
+      "actual_bootstrap_replicates_per_specification": "data/aggregate_sources/20261004/completion/symptoms_summary.json"
+    },
+    "result_sources": [
+      "data/aggregate_sources/20261004/completion/symptoms_summary.json"
+    ],
+    "method_configurations": [
+      "config/scientific_completion_20261004_v1.json"
+    ]
+  },
+  "U08": {
+    "bootstrap_sources": {
+      "actual_bootstrap_replicates_per_specification": "data/aggregate_sources/20261004/python_remaining/candidate_summary.json"
+    },
+    "result_sources": [
+      "data/aggregate_sources/20261004/python_remaining/candidate_summary.json"
+    ],
+    "method_configurations": [
+      "config/dask_python_remaining_20261003_v1.json"
+    ]
+  },
+  "U09": {
+    "bootstrap_sources": {
+      "actual_bootstrap_replicates_per_specification": "data/aggregate_sources/20261004/python_remaining/candidate_summary.json"
+    },
+    "result_sources": [
+      "data/aggregate_sources/20261004/python_remaining/candidate_summary.json"
+    ],
+    "method_configurations": [
+      "config/dask_python_remaining_20261003_v1.json"
+    ]
+  },
+  "U10": {
+    "bootstrap_sources": {
+      "actual_bootstrap_replicates_per_specification": "data/aggregate_sources/20261004/python_remaining/candidate_summary.json"
+    },
+    "result_sources": [
+      "data/aggregate_sources/20261004/python_remaining/candidate_summary.json"
+    ],
+    "method_configurations": [
+      "config/dask_python_remaining_20261003_v1.json"
+    ]
+  },
+  "U15": {
+    "bootstrap_sources": {
+      "actual_bootstrap_replicates_per_specification": "data/aggregate_sources/20261004/completion/finite_changes_summary.json"
+    },
+    "result_sources": [
+      "data/aggregate_sources/20261004/completion/finite_changes_summary.json"
+    ],
+    "method_configurations": [
+      "config/scientific_completion_20261004_v1.json"
+    ]
+  },
+  "U03": {
+    "bootstrap_sources": {
+      "actual_complete_fpca_replicates_per_interval": "data/aggregate_sources/20261004/FPCA_precision/complete_summary.json",
+      "actual_sparse_fpca_replicates_per_specification": "data/aggregate_sources/20261004/R_main/sparse_summary.json"
+    },
+    "validation_repeats": 20,
+    "result_sources": [
+      "data/aggregate_sources/20261004/FPCA_precision/complete_summary.json",
+      "data/aggregate_sources/20261004/R_main/sparse_summary.json",
+      "data/aggregate_sources/method_inputs/FPCA_reconstruction_all_repeats.csv"
+    ],
+    "method_configurations": [
+      "config/dask_R_complete_precision_20261004_v1.json",
+      "config/dask_R_analysis_20261003_v1.json"
+    ]
+  },
+  "U05": {
+    "validation_repeats": 20,
+    "result_sources": [
+      "data/aggregate_sources/method_inputs/partition_recovery_and_baseline.csv"
+    ],
+    "method_configurations": [
+      "config/dask_python_remaining_20261003_v1.json"
+    ]
+  },
+  "U11": {
+    "validation_repeats": 20,
+    "result_sources": [
+      "data/aggregate_sources/method_inputs/partition_recovery_and_baseline.csv"
+    ],
+    "method_configurations": [
+      "config/dask_python_remaining_20261003_v1.json"
+    ]
+  },
+  "U12": {
+    "validation_repeats": 20,
+    "result_sources": [
+      "data/aggregate_sources/method_inputs/partition_recovery_and_baseline.csv"
+    ],
+    "method_configurations": [
+      "config/dask_python_remaining_20261003_v1.json"
+    ]
+  },
+  "U13": {
+    "validation_repeats": 20,
+    "result_sources": [
+      "data/aggregate_sources/method_inputs/prediction_all20_repeats.csv"
+    ],
+    "method_configurations": [
+      "config/dask_prediction_repeats_20261003_v1.json"
+    ]
+  }
+}

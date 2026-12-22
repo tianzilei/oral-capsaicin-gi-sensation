@@ -2,8 +2,8 @@
   {
     "name": "S1",
     "title": "Sample formation and selection",
-    "links": "Table 1 and Figure S1",
-    "notes": "The imaging sample requires complete ratings and both optical signals for minutes 1–10. HR denotes heart rate. Participants with both source files and those in the imaging sample form different sets of 135.",
+    "links": "Related to Table 1. See also Figure S1.",
+    "notes": "The optical sample requires ratings and both optical signals in all 11 groups for minutes 1–10. Of 135 participants with both recording files, 104 also belong to the optical sample of 135. HR denotes heart rate.",
     "sections": [
       {
         "id": "S1A1",
@@ -11,8 +11,9 @@
         "title": "Participant characteristics",
         "note": "Continuous quantities are medians (quartiles). Percentages use the column total. BMI is body mass index.",
         "file": "Table1",
-        "tier": 1,
-        "rows": 8
+        "rows": 8,
+        "role": "Core evidence",
+        "row": 5
       },
       {
         "id": "S1A2",
@@ -20,44 +21,49 @@
         "title": "Ratings in overlapping samples",
         "note": "The block change subtracts the mean of minutes 1–5 from the mean of minutes 6–10. SD describes variation across participants.",
         "file": "TableS01b_sample_selection",
-        "tier": 2,
-        "rows": 5
+        "rows": 5,
+        "role": "Sensitivity analysis",
+        "row": 17
       },
       {
         "id": "S1A3",
         "i": 3,
-        "title": "Recording availability and grid eligibility",
-        "note": "Counts refer to participants. ACQ denotes the peripheral recording. Availability of a file alone does not establish a usable series.",
+        "title": "Recording files and eligibility for the ten-minute window",
+        "note": "ACQ denotes the electrophysiological file. File counts describe recording availability. Grid counts require usable observations throughout the analysis window.",
         "file": "cohorts",
-        "tier": 1,
-        "rows": 4
+        "rows": 4,
+        "role": "Core evidence",
+        "row": 26
       },
       {
         "id": "S1B",
         "i": 7,
-        "title": "Three mutually exclusive groups with complete ratings",
-        "note": "Within 206 participants, 135 passed the optical grid, 42 failed and 29 lacked an optical file. Counts apply to binary measures.",
+        "title": "Optical coverage among the 206 participants with ten ratings",
+        "note": "All 206 participants had ten ratings. Of these, 135 had full optical coverage, 42 had incomplete coverage and 29 had no optical file. Binary measures are counts.",
         "file": "G3_groups",
-        "tier": 1,
-        "rows": 24
+        "rows": 24,
+        "role": "Core evidence",
+        "row": 34
       },
       {
         "id": "S1C1",
         "i": 6,
         "title": "Pairwise differences among the three groups",
-        "note": "Differences use group 1 minus group 2. SMD denotes the standardized mean difference. Fraction differences are on a 0–1 scale.",
+        "note": "Subtract the second group from the first (Figure S1B). SMD denotes the standardized mean difference. Fraction differences retain the 0–1 scale.",
         "file": "G3_differences",
-        "tier": 2,
-        "rows": 24
+        "rows": 24,
+        "role": "Sensitivity analysis",
+        "row": 62
       },
       {
         "id": "S1C2",
         "i": 4,
         "title": "Selection into the imaging and heart rate samples",
-        "note": "Differences compare included with excluded participants within each parent sample. Age is in years and slope in rating points per minute.",
+        "note": "Differences compare included with excluded participants within each parent sample. Figure S1C compares 103 with HR against 32 others. Age is in years and slope in rating points per minute.",
         "file": "selection",
-        "tier": 1,
-        "rows": 16
+        "rows": 16,
+        "role": "Sensitivity analysis",
+        "row": 90
       },
       {
         "id": "S1D1",
@@ -65,8 +71,9 @@
         "title": "Optical eligibility among 177 participants with a recording",
         "note": "The four exclusion categories together account for the 42 participants who failed the optical grid.",
         "file": "G3_reasons",
-        "tier": 3,
-        "rows": 5
+        "rows": 5,
+        "role": "Core evidence",
+        "row": 110
       },
       {
         "id": "S1D2",
@@ -74,25 +81,27 @@
         "title": "Usable optical channels by signal",
         "note": "Quartiles summarize the number of qualified channels per participant. The final fields count participants.",
         "file": "G3_channels",
-        "tier": 3,
-        "rows": 4
+        "rows": 4,
+        "role": "Core evidence",
+        "row": 119
       }
     ]
   },
   {
     "name": "S2",
     "title": "Ratings, trajectories and directions of change",
-    "links": "Figures 1, S1 and S3",
-    "notes": "Discomfort was rated from 0 to 10. E marks a protocol end after two pain-free minutes in succession. T marks early termination. Observed zeros are retained. Minutes 11–20 describe follow-up availability.",
+    "links": "Related to Figure 1 and Table 1. See also Figures S1 and S3.",
+    "notes": "Ratings range from 0 to 10. Two consecutive confirmed zeros ended follow-up (E). Intolerable discomfort led to early termination (T). Confirmed zeros count as observations. Minutes 11–20 describe follow-up.",
     "sections": [
       {
         "id": "S2A1",
         "i": 12,
         "title": "Availability by nominal minute",
-        "note": "The denominator is 215 at every minute. The mean uses observed ratings only.",
+        "note": "Counts start from 215 participants at every minute. Means use observed ratings, including confirmed zeros up to the protocol stop. Later unobserved ratings remain missing.",
         "file": "TableS01a_ratings_flow",
-        "tier": 2,
-        "rows": 20
+        "rows": 20,
+        "role": "Core evidence",
+        "row": 5
       },
       {
         "id": "S2A2",
@@ -100,8 +109,9 @@
         "title": "Observed scale endpoints and constant trajectories",
         "note": "Endpoint fractions use observations at each minute. The summary row counts people across minutes 1–10. A zero slope can occur with varying ratings.",
         "file": "G1_boundaries",
-        "tier": 2,
-        "rows": 63
+        "rows": 63,
+        "role": "Core evidence",
+        "row": 29
       },
       {
         "id": "S2B1",
@@ -109,8 +119,9 @@
         "title": "Original and participant-centered means",
         "note": "Centering removes each participant’s own ten-minute mean. Quartiles describe the distribution across participants at each minute.",
         "file": "group_minutes",
-        "tier": 3,
-        "rows": 30
+        "rows": 30,
+        "role": "Core evidence",
+        "row": 96
       },
       {
         "id": "S2B2",
@@ -118,17 +129,19 @@
         "title": "Centered trajectories used in Figure 1",
         "note": "Means and quartiles use the same 135 participants throughout. Optical series retain the recorded scale.",
         "file": "Fig1_curves",
-        "tier": 1,
-        "rows": 30
+        "rows": 30,
+        "role": "Core evidence",
+        "row": 130
       },
       {
         "id": "S2C1",
         "i": 9,
         "title": "Correlations of mean curves and individual trajectories",
-        "note": "Group r correlates the two mean curves. Three constant rating curves give undefined individual Pearson correlations. Sign counts and quartiles use the remaining 132.",
+        "note": "Group r compares the two ten-minute mean curves (n = 135). Three people gave constant ratings. The 132 defined individual correlations include 43 negative correlations for HbO.",
         "file": "Fig1_concordance",
-        "tier": 1,
-        "rows": 2
+        "rows": 2,
+        "role": "Core evidence",
+        "row": 164
       },
       {
         "id": "S2C2",
@@ -136,17 +149,19 @@
         "title": "Distribution of individual Pearson correlations",
         "note": "The two limits are bin edges. Each signal contributes 132 defined correlations.",
         "file": "Fig1_histogram",
-        "tier": 1,
-        "rows": 20
+        "rows": 20,
+        "role": "Core evidence",
+        "row": 170
       },
       {
         "id": "S2D1",
         "i": 13,
-        "title": "Changes between two blocks and between selected endpoints",
-        "note": "Mean change and its interval use paired complete blocks (6–10 minus 1–5) or paired endpoints. Available change uses separate available samples at the two time points or blocks (later mean minus earlier mean). The 15→20 comparison (56 pairs) is follow-up context only. LOO omits one participant.",
+        "title": "Paired changes and changes in available-sample means",
+        "note": "Paired changes use both blocks (minutes 6–10 minus 1–5) or both endpoints. Available changes subtract the earlier mean from the later mean using all observations at each time. The 15→20 comparison uses 56 follow-up pairs. LOO omits one participant.",
         "file": "TableS02a_change_summary",
-        "tier": 3,
-        "rows": 10
+        "rows": 10,
+        "role": "Exploratory analysis",
+        "row": 194
       },
       {
         "id": "S2D2",
@@ -154,8 +169,9 @@
         "title": "Joint directions of change",
         "note": "Codes −1, 0 and 1 denote decreases, ties and increases. Expected counts use independent directions with the observed margins.",
         "file": "TableS02b_joint_sign",
-        "tier": 3,
-        "rows": 27
+        "rows": 27,
+        "role": "Exploratory analysis",
+        "row": 208
       },
       {
         "id": "S2D3",
@@ -163,34 +179,37 @@
         "title": "Block changes in separate and matched samples",
         "note": "The statistic identifies the estimate. Spearman ρ relates changes in signal and rating. The HR difference compares adjusted and unadjusted estimates. Bootstrap draws resample participants.",
         "file": "TableS02c_paired_global",
-        "tier": 3,
-        "rows": 72
+        "rows": 72,
+        "role": "Exploratory analysis",
+        "row": 239
       }
     ]
   },
   {
     "name": "S3",
     "title": "Device timing and response records",
-    "links": "Figure S2",
-    "notes": "Optical and peripheral recordings have separate clocks. Relative agreement of event intervals cannot identify the absolute time of a rating. ACQ denotes the peripheral recording and RT response time.",
+    "links": "Related to Figures 1 and 2. See also Figure S2.",
+    "notes": "The optical and electrophysiological recordings (ACQ) used separate clocks. Event intervals measure relative timing. The logs do not establish when a participant responded. RT denotes response time.",
     "sections": [
       {
         "id": "S3A1",
         "i": 18,
-        "title": "Time differences from recording metadata",
-        "note": "Differences are in seconds. The first row uses both source files regardless of eligibility for the main analysis.",
+        "title": "Differences between optical and electrophysiological start times",
+        "note": "The first row includes all 135 participants with both optical and electrophysiological files. Of these, 104 met the optical sample criteria (S1A3). Differences are in seconds.",
         "file": "metadata_times",
-        "tier": 3,
-        "rows": 2
+        "rows": 2,
+        "role": "Core evidence",
+        "row": 5
       },
       {
         "id": "S3A2",
         "i": 22,
         "title": "Device and program-log linkage",
-        "note": "Gaps equal device time minus log time (s). After first-event alignment, 75 of 135 had regular optical events with corroborating log intervals. Among 103 with HR, 94 ACQ recordings matched a log within 2 s. See D2 for joint evidence.",
+        "note": "Gaps equal device time minus log time (s). After first-event alignment, 75 of 135 optical recordings had regular markers and matching log intervals. In the HR subset, 94 of 103 ACQ recordings began within 2 s of the first logged evaluation.",
         "file": "G0d_log_linkage",
-        "tier": 2,
-        "rows": 6
+        "rows": 6,
+        "role": "Core evidence",
+        "row": 11
       },
       {
         "id": "S3B1",
@@ -198,8 +217,9 @@
         "title": "Task markers and event intervals",
         "note": "Regular timing requires nine gaps of 60 ± 2 s between the first ten markers. Gaps are counted across recordings. First-marker times are in seconds.",
         "file": "G0_task_events",
-        "tier": 3,
-        "rows": 3
+        "rows": 3,
+        "role": "Core evidence",
+        "row": 21
       },
       {
         "id": "S3B2",
@@ -207,17 +227,19 @@
         "title": "Program events and local timing fields",
         "note": "Time summaries are in seconds. Counts refer to entries in the selected field. A total of zero indicates that no entries were available.",
         "file": "G0f_times",
-        "tier": 3,
-        "rows": 10
+        "rows": 10,
+        "role": "Core evidence",
+        "row": 28
       },
       {
         "id": "S3C",
         "i": 24,
         "title": "Availability of responses and response times",
-        "note": "Field counts refer to rows with a column. Filled counts require an entry. The 1,150 linked optical rows had no recorded responses in these fields. Missing entries are distinct from observed zero ratings. Numeric log entries cannot establish response timing.",
+        "note": "Field counts include rows with a response column. Filled counts require an entry. All 1,150 linked optical rows had blank response fields. The rating data distinguish confirmed zeros from missing entries.",
         "file": "G0g_response_coverage",
-        "tier": 2,
-        "rows": 2
+        "rows": 2,
+        "role": "Core evidence",
+        "row": 42
       },
       {
         "id": "S3D1",
@@ -225,52 +247,57 @@
         "title": "Peripheral channels and recording structure",
         "note": "ECG and EGG totals count channels. EMG denotes electromyography. The 600 s check requires finite and variable data.",
         "file": "G0_peripheral",
-        "tier": 3,
-        "rows": 3
+        "rows": 3,
+        "role": "Core evidence",
+        "row": 48
       },
       {
         "id": "S3D2",
         "i": 21,
         "title": "Cross-device evidence for a common program record",
-        "note": "Of 103 participants with HR, 86 had a shared verified log and ACQ agreement within 2 s. Of those, 61 also had corroborating relative optical timing across ten evaluations. This leaves the time of the actual response unresolved.",
+        "note": "Of 103 participants with HR, 86 had a shared verified log and ACQ agreement within 2 s. Of these, 61 also met the optical timing criterion across ten evaluations (Figure S2A).",
         "file": "G0d_joint_clock",
-        "tier": 2,
-        "rows": 2
+        "rows": 2,
+        "role": "Core evidence",
+        "row": 55
       }
     ]
   },
   {
     "name": "S4",
     "title": "Sensitivity to the analysis window",
-    "links": "Figures 2, 3 and S2",
-    "notes": "D compares each participant’s own optical–rating product with the mean product from other participants in the same month. L and R denote the linear projection and its orthogonal remainder. Shifts are in seconds unless marked.",
+    "links": "Related to Figures 2 and 3. See also Figure S2.",
+    "notes": "Each comparison varies the start time or shifts one series. D is the own-minus-peer difference in mean scaled products within acquisition month. L and R denote the linear projection and its orthogonal remainder.",
     "sections": [
       {
         "id": "S4A",
         "i": 27,
-        "title": "Recording start and first task marker",
+        "title": "Recording onset versus the first task marker",
         "note": "The first marker and regular-marker rules define separate sets. Original windows are shown both for matched participants and for the common set of qualified channels.",
         "file": "G0b_clock_sensitivity",
-        "tier": 3,
-        "rows": 12
+        "rows": 12,
+        "role": "Sensitivity analysis",
+        "row": 5
       },
       {
         "id": "S4B",
         "i": 28,
         "title": "Component comparisons for matched analysis windows",
-        "note": "Compare the original and task windows on the common channels. The normalized quantities r(L) and r(R) use component-specific norms. Δr = r(L) − r(R).",
+        "note": "Compare file start and task onset on the same channels. Each component uses its own norms. The exploratory contrast Δr = r(L) − r(R) compares slope and residual associations within each signal (Figure S2B).",
         "file": "G0c_clock_normalized",
-        "tier": 2,
-        "rows": 12
+        "rows": 12,
+        "role": "Sensitivity analysis",
+        "row": 21
       },
       {
         "id": "S4C",
         "i": 29,
         "title": "Subset with log evidence for relative timing",
-        "note": "Counts progress from corroboration to duration, matched coverage and another participant in the same month. The latter count defines the estimable comparison.",
+        "note": "Counts progress from log support to recording length, matched coverage and eligibility for pairing. Of 75 participants with corroborating event intervals, 74 had usable paired windows.",
         "file": "G0e_corroborated",
-        "tier": 2,
-        "rows": 4
+        "rows": 4,
+        "role": "Sensitivity analysis",
+        "row": 37
       },
       {
         "id": "S4D1",
@@ -278,78 +305,85 @@
         "title": "Optical shifts in seconds",
         "note": "The two windows share participants. Group r compares mean curves. The second version omits constant rating curves.",
         "file": "optical_shift",
-        "tier": 3,
-        "rows": 4
+        "rows": 4,
+        "role": "Sensitivity analysis",
+        "row": 45
       },
       {
         "id": "S4D2",
         "i": 25,
         "title": "Nominal shifts in whole minutes",
-        "note": "Shifts are sensitivity checks. No optimal lag was selected. Each row identifies the shifted series. Partial r and its difference from unadjusted r are available for the HR analysis.",
+        "note": "Each row identifies the shifted series and direction. In the HR subset, the table also gives partial r and its difference from unadjusted r. Both lag directions were examined.",
         "file": "nominal_shift",
-        "tier": 3,
-        "rows": 12
+        "rows": 12,
+        "role": "Sensitivity analysis",
+        "row": 53
       }
     ]
   },
   {
     "name": "S5",
     "title": "Pairing differences and temporal components",
-    "links": "Figures 2–4 and S5",
-    "notes": "Own and other are standardized products. D = own − other within acquisition month. L and R partition D using a common denominator. The two samples in A use separate Benjamini–Yekutieli (BY) correction families.",
+    "links": "Related to Figures 2–4. See also Figures S4 and S5.",
+    "notes": "D equals the mean scaled product for a participant’s own ratings minus the mean for same-month peers. Linear (L) and residual (R) contributions sum to D on a common scale. S5D2 normalizes each component separately.",
     "sections": [
       {
         "id": "S5A",
         "i": 30,
-        "title": "Own and mismatched products by signal and transformation",
-        "note": "BY covers six tests for n = 135 and nine for n = 102. Only centered HbO and HR in the latter have q ≈ 0.405. Two-sided permutations assume exchangeable whole trajectories within month. Bootstrap mismatches exclude all copies of the same participant. Bounds refer to D. MaxT is a sensitivity check.",
+        "title": "Pairing differences by signal and transformation",
+        "note": "Benjamini–Yekutieli (BY) adjustment covers six tests for n = 135 and nine for n = 102, separately. Two-sided tests permute whole trajectories within months. Bootstrap mismatches exclude all copies of the same person. Limits apply to D. MaxT is a sensitivity check.",
         "file": "TableS03a_pairing",
-        "tier": 1,
-        "rows": 15
+        "rows": 15,
+        "role": "Core evidence",
+        "row": 5
       },
       {
         "id": "S5B",
         "i": 31,
-        "title": "Projection of D and direct contrasts",
-        "note": "HbO minus HbR (0.184 for D) is exploratory. The signals were not directly compared on Δr. Unit scaling rescales participant curves. L − R uses unrounded contributions to D with a common denominator. Energy shares in D1 describe magnitude.",
+        "title": "Contrasts between contributions to D and between signals",
+        "note": "L − R compares unrounded contributions to D on a common scale. HbO minus HbR compares signals on that scale. The exploratory Δr in S5D2 compares components within each signal. Unit scaling rescales each participant’s curves.",
         "file": "TableS03b_linear_split",
-        "tier": 1,
-        "rows": 15
+        "rows": 15,
+        "role": "Exploratory analysis",
+        "row": 24
       },
       {
         "id": "S5C",
         "i": 32,
         "title": "Components of the own product",
-        "note": "The group, month and participant terms sum to the own product. The participant term and the mismatch contrast D have different definitions.",
+        "note": "The group, month and participant terms add to the own product. D in S5A additionally uses the product for same-month peers.",
         "file": "TableS03c_cross_product_parts",
-        "tier": 1,
-        "rows": 6
+        "rows": 6,
+        "role": "Exploratory analysis",
+        "row": 43
       },
       {
         "id": "S5D1",
         "i": 33,
-        "title": "Norms, cosines and contribution to D",
-        "note": "For each component, the product of the two norms and the weighted cosine gives its contribution to D. Energy shares are percentages within each series.",
+        "title": "Linear and residual contributions to D on a common scale",
+        "note": "Multiply the two norms by the weighted cosine to obtain each contribution to D. The linear and residual terms sum to the full D. Energy shares are percentages within each series. S5B gives the exploratory contrast L − R.",
         "file": "G1_components",
-        "tier": 1,
-        "rows": 6
+        "rows": 6,
+        "role": "Core evidence",
+        "row": 53
       },
       {
         "id": "S5D2",
         "i": 34,
-        "title": "Normalized alignment and linear energy fractions",
-        "note": "Δr = r(L) − r(R). Each cosine uses its own component norms. The cosines do not add to the overall cosine. Opposing effects may cancel within R. Component reliability is unknown. Linear fractions range from 0 to 1.",
+        "title": "Separately normalized associations and their difference Δr",
+        "note": "Each component uses its own norms. Δr = r(L) − r(R) compares the weighted correlation of slopes with the cosine of pooled residuals. The additive contributions to D are in S5D1. Linear fractions range from 0 to 1.",
         "file": "G1_normalized",
-        "tier": 1,
-        "rows": 12
+        "rows": 12,
+        "role": "Exploratory analysis",
+        "row": 63
       }
     ]
   },
   {
     "name": "S6",
     "title": "Slope ordering, endpoints and influence",
-    "links": "Figures 3, S3 and S4",
-    "notes": "Within-month Kendall τa compares the ordering of participant slopes. Ties contribute zero. Pairs can share participants. Deletion ranges show sensitivity to omissions.",
+    "links": "Related to Figures 2 and 3. See also Figures S3 and S4.",
+    "notes": "Within-month Kendall τa compares the rank order of slopes. Ties contribute zero. S6B compares signs within each person. S6C–D4 show how the estimates change when observations are omitted.",
     "sections": [
       {
         "id": "S6A1",
@@ -357,17 +391,19 @@
         "title": "Within-month slope ordering",
         "note": "Holm correction covers the two optical signals. Bootstrap intervals use participants as the resampling unit.",
         "file": "slope_rank",
-        "tier": 1,
-        "rows": 2
+        "rows": 2,
+        "role": "Core evidence",
+        "row": 5
       },
       {
         "id": "S6A2",
         "i": 42,
-        "title": "Ties and concordance",
-        "note": "The two marginal tie counts each include double ties. The weighted statistic accounts for acquisition months.",
+        "title": "Concordant, discordant and tied pairs within months",
+        "note": "The 1,460 same-month pairs share participants. Bootstrap draws resample participants within months. Both marginal tie counts include double ties. The weighted statistic accounts for acquisition month.",
         "file": "G1_ties",
-        "tier": 2,
-        "rows": 2
+        "rows": 2,
+        "role": "Core evidence",
+        "row": 11
       },
       {
         "id": "S6B",
@@ -375,8 +411,9 @@
         "title": "Joint signs of participant slopes",
         "note": "Signs use −1 for negative, 0 for zero and 1 for positive. The two scales use raw slopes and slopes relative to the acquisition month.",
         "file": "slope_signs",
-        "tier": 2,
-        "rows": 36
+        "rows": 36,
+        "role": "Core evidence",
+        "row": 17
       },
       {
         "id": "S6C",
@@ -384,17 +421,19 @@
         "title": "Effect of excluding constant rating curves",
         "note": "The complete sample includes three participants with constant ratings. The comparison removes those three together.",
         "file": "G1_constant",
-        "tier": 2,
-        "rows": 4
+        "rows": 4,
+        "role": "Sensitivity analysis",
+        "row": 57
       },
       {
         "id": "S6D1",
         "i": 37,
         "title": "Omission of individual minutes or both endpoints",
-        "note": "Omitting interior minutes changes the time grid. Omitting endpoints shortens the window. No adjacent change bridges a gap. Removing both minutes 1 and 10 leaves HbO D = 0.148.",
+        "note": "Omitting an interior minute leaves a gap. Adjacent changes stop at that gap. Omitting both endpoints leaves minutes 2–9 and gives D = 0.148 for HbO (Figure S3B, “1+10”).",
         "file": "omit_minute",
-        "tier": 2,
-        "rows": 24
+        "rows": 24,
+        "role": "Sensitivity analysis",
+        "row": 65
       },
       {
         "id": "S6D2",
@@ -402,8 +441,9 @@
         "title": "Deletion of one participant within selected subsets",
         "note": "Eligible n is the number of possible deletions. Maximum changes are absolute differences from the corresponding full estimate.",
         "file": "G1_influence",
-        "tier": 3,
-        "rows": 60
+        "rows": 60,
+        "role": "Sensitivity analysis",
+        "row": 93
       },
       {
         "id": "S6D3",
@@ -411,8 +451,9 @@
         "title": "Ranges after deleting one participant",
         "note": "The summary spans participant omissions. The shared component is expressed as a percentage.",
         "file": "TableS10d_leave_person_ranges",
-        "tier": 3,
-        "rows": 6
+        "rows": 6,
+        "role": "Sensitivity analysis",
+        "row": 157
       },
       {
         "id": "S6D4",
@@ -420,34 +461,37 @@
         "title": "Deletion of one acquisition month",
         "note": "The month index identifies the excluded month. The remaining participants contribute a pooled estimate for each signal and transformation.",
         "file": "TableS10c_pairing_leave_month",
-        "tier": 3,
-        "rows": 48
+        "rows": 48,
+        "role": "Sensitivity analysis",
+        "row": 167
       }
     ]
   },
   {
     "name": "S7",
     "title": "Scale dependence and month omissions",
-    "links": "Figures 3 and S4",
-    "notes": "r(L) is the weighted cosine of linear scores and r(R) the cosine of stacked remainders. Δr = r(L) − r(R). Unit scaling uses the participant root mean square (RMS). Three constant rating curves remain in the analysis.",
+    "links": "Related to Figure 3. See also Figure S4.",
+    "notes": "The exploratory contrast Δr = r(L) − r(R) compares the weighted correlation of slopes with the weighted cosine of pooled residuals. Unit scaling uses each participant’s root mean square (RMS). Three constant rating curves stay at zero before month centering.",
     "sections": [
       {
         "id": "S7A",
         "i": 43,
-        "title": "Paired scale comparisons",
-        "note": "For HbO, unit scaling gives Δr = 0.235 [0.052, 0.415]. Unit minus original uses paired participant bootstrap draws. Its interval (+0.052 [−0.063, 0.162]) establishes neither an increase nor equivalence. Intervals are pointwise. Normalization cannot correct unknown component reliability.",
+        "title": "Change in Δr after scaling each trajectory to unit RMS",
+        "note": "For HbO, unit scaling gives Δr = 0.235 (95% interval 0.052 to 0.415). Subtracting the original estimate in paired bootstrap draws gives a shift of 0.052 (−0.063 to 0.162). Both intervals are pointwise.",
         "file": "A1_paired",
-        "tier": 1,
-        "rows": 18
+        "rows": 18,
+        "role": "Sensitivity analysis",
+        "row": 5
       },
       {
         "id": "S7B",
         "i": 44,
         "title": "Overlapping estimates after omission of one month",
-        "note": "Each omission pools the remaining seven months. These overlapping estimates assess influence and cannot serve as independent replications. The change in Δr is relative to the eight-month estimate.",
+        "note": "Each estimate pools seven months. Samples overlap across omissions. The change in Δr is measured from the eight-month estimate.",
         "file": "A2_omit_month",
-        "tier": 2,
-        "rows": 48
+        "rows": 48,
+        "role": "Sensitivity analysis",
+        "row": 27
       },
       {
         "id": "S7C",
@@ -455,25 +499,27 @@
         "title": "Sign and range across the eight omissions",
         "note": "Extrema describe the deletion estimates. The month index identifies the largest absolute departure from the full estimate.",
         "file": "A2_ranges",
-        "tier": 2,
-        "rows": 6
+        "rows": 6,
+        "role": "Sensitivity analysis",
+        "row": 79
       }
     ]
   },
   {
     "name": "S8",
     "title": "Functional principal component comparisons",
-    "links": "Figure S8",
-    "notes": "Functional principal component analysis (FPCA) uses two unwhitened scores per series. RV describes unsigned association. G06 is an exploratory candidate. Table S9 links group numbers to channels. The comparisons share participants.",
+    "links": "Related to Figures 3 and 5. See also Figure S8.",
+    "notes": "Functional principal component analysis (FPCA) yields two unwhitened scores per series. RV measures unsigned similarity between sets of scores. The screen and the G06 comparisons share participants. Table S9A lists the channels.",
     "sections": [
       {
         "id": "S8A",
         "i": 46,
         "title": "Initial screen of 22 optical features and heart rate",
-        "note": "BY covers 23 tests with 9,999 whole-participant permutations. Each feature has 999 valid bootstrap draws for stability. PC1 and PC2 are proportions of variance. Angles are 95th percentiles in degrees. Sample sizes vary by feature.",
+        "note": "Benjamini–Yekutieli (BY) adjustment covers 23 tests with 9,999 participant permutations. Each feature has 999 valid bootstrap draws. PC1 and PC2 give proportions of variance. Angles are 95th percentiles in degrees. Sample sizes vary by feature.",
         "file": "TableS04a_fpca_associations",
-        "tier": 2,
-        "rows": 23
+        "rows": 23,
+        "role": "Exploratory analysis",
+        "row": 5
       },
       {
         "id": "S8B1",
@@ -481,35 +527,39 @@
         "title": "Screen with 99,999 permutations",
         "note": "The 23 tests use 99,999 permutations with BY correction. Absolute error compares recomputed and original RV. Double-centered r measures signed alignment after removing participant and minute means.",
         "file": "TableS04b_RV_99999",
-        "tier": 2,
-        "rows": 23
+        "rows": 23,
+        "role": "Exploratory analysis",
+        "row": 32
       },
       {
         "id": "S8B2",
         "i": 48,
         "title": "Within-month permutations for optical features",
-        "note": "Each of 22 optical features uses 99,999 within-month permutations. The BY adjustment uses 23 positions, with the remaining p set to 1.",
+        "note": "Each of the 22 optical features uses 99,999 within-month permutations. A placeholder p = 1 for HR keeps the Benjamini–Yekutieli (BY) family at 23 positions, as in S8A.",
         "file": "TableS04c_RV_month",
-        "tier": 2,
-        "rows": 22
+        "rows": 22,
+        "role": "Exploratory analysis",
+        "row": 59
       },
       {
         "id": "S8C",
         "i": 49,
-        "title": "Common optical sample of 139 participants",
-        "note": "In 139 participants, each of four versions uses 9,999 permutations and a separate BY family of 22 optical results plus one p = 1. Scores are refitted for the target, other-ten mean, difference curve and detrended target. The difference curve has its own RV.",
+        "title": "Four curve comparisons in the same 139 participants",
+        "note": "In 139 participants, each version uses 9,999 permutations and a separate BY family of 22 optical tests plus p = 1 for HR. FPCA is fitted separately to the target, the other ten groups’ mean, their difference curve and the detrended target.",
         "file": "TableS04d_RV_shared",
-        "tier": 2,
-        "rows": 88
+        "rows": 88,
+        "role": "Exploratory analysis",
+        "row": 85
       },
       {
         "id": "S8D1",
         "i": 50,
         "title": "Sensitivity checks for HbO in G06",
-        "note": "Rows vary the minute, recording window, HR condition or channel definition. The final row checks association with channel loss. Compare sample sizes before interpreting changes.",
+        "note": "Rows vary the minute, recording window, HR condition or channel definition for HbO in G06. Sample sizes vary by row. The last row relates the result to channel loss.",
         "file": "TableS04e_target_stress",
-        "tier": 3,
-        "rows": 20
+        "rows": 20,
+        "role": "Sensitivity analysis",
+        "row": 177
       },
       {
         "id": "S8D2",
@@ -517,16 +567,17 @@
         "title": "Numerical verification of the FPCA screen",
         "note": "Absolute error compares RV with the original screen. The PC columns report proportions on the scale 0–1.",
         "file": "fpca_verification",
-        "tier": 3,
-        "rows": 23
+        "rows": 23,
+        "role": "Sensitivity analysis",
+        "row": 201
       }
     ]
   },
   {
     "name": "S9",
     "title": "Channel groups and template coordinates",
-    "links": "Figures S6 and S7",
-    "notes": "G01–G11 identify fixed channel groups. Template assignments describe a shared layout. The automated anatomical labeling (AAL) overlaps do not establish individual cortical locations. Channel-specific sample sizes and D are in Table S11D1.",
+    "links": "Related to Figures 1 and 5. See also Figures S6 and S8.",
+    "notes": "G01–G11 identify fixed groups on a shared template. Automated anatomical labeling (AAL) overlaps refer to this template. Native distances use digitizer units. Template distances use millimeters. Table S11D1 gives channel-specific samples.",
     "sections": [
       {
         "id": "S9A",
@@ -534,26 +585,29 @@
         "title": "Channel assignments and candidate coordinates",
         "note": "G06 contains CH14 and CH32. Both candidate x coordinates are positive (+1.67 and +3.67 mm). The largest AAL overlaps carry left and right labels, respectively. Template coordinates and midpoint errors are in mm. Native gaps retain digitizer units.",
         "file": "TableS05a_localization_audit",
-        "tier": 2,
-        "rows": 42
+        "rows": 42,
+        "role": "Core evidence",
+        "row": 5
       },
       {
         "id": "S9B1",
         "i": 53,
         "title": "Coordinate ordering checks",
-        "note": "Digitizer order recovers all 42 channel weight profiles. CH25 has two matching AAL rows, so profile matches need not be unique. The fixed label agrees with the largest AAL overlap for 25 of 42 channels. Distance r compares layout geometry. These checks cannot establish individual anatomy.",
+        "note": "Digitizer order recovers all 42 channel weight profiles. CH25 matches two AAL rows. For 25 of 42 channels the fixed label matches the largest AAL overlap. Distance r compares the geometry of the two layouts.",
         "file": "TableS05b_coordinate_checks",
-        "tier": 2,
-        "rows": 2
+        "rows": 2,
+        "role": "Core evidence",
+        "row": 51
       },
       {
         "id": "S9B2",
         "i": 55,
         "title": "Pairwise distances across 42 channel positions",
-        "note": "Pair index gives display order only. The source lists distances for 861 unordered pairs without channel-pair identifiers. Native distances retain digitizer units. Template distances are in mm.",
+        "note": "The 861 unordered pairs have a display index only. The source omits channel-pair identifiers. Native distances use digitizer units and template distances use millimeters.",
         "file": "FigS3_geometry",
-        "tier": 3,
-        "rows": 861
+        "rows": 861,
+        "role": "Core evidence",
+        "row": 57
       },
       {
         "id": "S9C",
@@ -561,25 +615,27 @@
         "title": "Alternative assignments in the common comparison set",
         "note": "The seven labels with comparable estimates use fixed, largest-overlap or weighted assignments. Equivalent channel counts may be fractional. D uses the matched within-month sample.",
         "file": "TableS05c_allocation_comparison",
-        "tier": 3,
-        "rows": 42
+        "rows": 42,
+        "role": "Sensitivity analysis",
+        "row": 922
       }
     ]
   },
   {
     "name": "S10",
     "title": "Spatial variation and amplitude sensitivity",
-    "links": "Figures S6 and S7",
-    "notes": "The common mean occupies one dimension and centered contrasts occupy ten. SS denotes a sum of squares. Shares use the indicated level and signal. The spherical reference follows from the dimension counts.",
+    "links": "Related to Figure 5. See also Figures S6 and S7.",
+    "notes": "One dimension represents the equal-weight mean of 11 groups and ten represent contrasts among groups. SS denotes sum of squares. Shares use the specified signal and level. The spherical reference reflects the dimension counts.",
     "sections": [
       {
         "id": "S10A1",
         "i": 62,
         "title": "Shared and contrast variation by dimension",
-        "note": "The ratio divides shared SS per dimension by contrast SS per dimension. Sensitivity rows change the amplitude scale within participants and groups.",
+        "note": "Rank mean and Rank contrast count dimensions (1 and 10). The ratio compares SS per dimension on the mean axis with SS per contrast dimension. Capping and unit root mean square (RMS) scaling check sensitivity to amplitude.",
         "file": "G2_dimension",
-        "tier": 3,
-        "rows": 10
+        "rows": 10,
+        "role": "Core evidence",
+        "row": 5
       },
       {
         "id": "S10A2",
@@ -587,8 +643,9 @@
         "title": "Temporal levels and spatial components",
         "note": "Total shares use all levels for a given signal and transformation. Level shares compare the shared mean and spatial contrasts within one level.",
         "file": "TableS06a_ss_decomposition",
-        "tier": 3,
-        "rows": 36
+        "rows": 36,
+        "role": "Core evidence",
+        "row": 19
       },
       {
         "id": "S10B1",
@@ -596,8 +653,9 @@
         "title": "Spatial principal components",
         "note": "The absolute cosine measures alignment with the equal-weight mean direction. PC signs depend on orientation. Each signal and transformation has 11 components.",
         "file": "TableS06b_spatial_pca",
-        "tier": 3,
-        "rows": 66
+        "rows": 66,
+        "role": "Exploratory analysis",
+        "row": 59
       },
       {
         "id": "S10B2",
@@ -605,8 +663,9 @@
         "title": "Loadings for all channel groups",
         "note": "Rows identify the signal, transformation, component and fixed channel group. Use Table S9A to look up channels.",
         "file": "TableS06c_pca_weights",
-        "tier": 3,
-        "rows": 726
+        "rows": 726,
+        "role": "Exploratory analysis",
+        "row": 129
       },
       {
         "id": "S10B3",
@@ -614,52 +673,57 @@
         "title": "Correlation-based first principal component",
         "note": "The PC1 percentage is repeated across all 11 loadings of the same signal.",
         "file": "TableS06d_correlation_pca",
-        "tier": 3,
-        "rows": 22
+        "rows": 22,
+        "role": "Exploratory analysis",
+        "row": 859
       },
       {
         "id": "S10C1",
         "i": 60,
         "title": "Largest contribution from a single participant and group",
-        "note": "The denominator is the total within-month participant SS across all 11 groups of that signal. G08 contains only channel 35. Minimum coverage is a fraction.",
+        "note": "Each percentage uses the total within-month participant SS across all 11 groups for that signal. One G08 record (CH35) accounts for 48.4% of the HbR total (Figure S6B). Minimum coverage is a fraction.",
         "file": "TableS10a_influence_audit",
-        "tier": 2,
-        "rows": 2
+        "rows": 2,
+        "role": "Sensitivity analysis",
+        "row": 885
       },
       {
         "id": "S10C2",
         "i": 61,
-        "title": "Amplitude and aggregation rules",
-        "note": "Capping limits RMS to three times the group median. Unit scaling uses the participant and group RMS. Compare the shared percentage and PC1 separately.",
+        "title": "Spatial variance shares and D under alternative rules",
+        "note": "Figure S7B compares the mean axis and PC1 under three amplitude rules. Capping limits RMS to three times the group median. Unit scaling uses each participant’s RMS per group. The D column also includes the median rule, giving four estimates per signal.",
         "file": "TableS10b_scale_checks",
-        "tier": 2,
-        "rows": 8
+        "rows": 8,
+        "role": "Sensitivity analysis",
+        "row": 891
       }
     ]
   },
   {
     "name": "S11",
     "title": "Group and single-channel associations",
-    "links": "Figures 4, S6 and S7",
-    "notes": "Each family combines 11 channel groups and two optical signals for one sample, transformation and method. The partial models control either the all-group mean or one mean curve of the other ten groups. HR denotes heart rate.",
+    "links": "Related to Figures 2, 4, and 5. See also Figures S6 and S7.",
+    "notes": "Each family covers 11 groups and two optical signals for one sample, transformation and method. The partial models control for the mean of all 11 groups or the mean of the other ten. The heart rate (HR) subset includes 103 of 135 participants.",
     "sections": [
       {
         "id": "S11A",
         "i": 63,
         "title": "Within-month correlations and simultaneous intervals",
-        "note": "Each family covers 22 tests with simultaneous intervals. The all-group mean includes the target and hence depends on it by construction. Figure S6D uses only the mean of the other ten groups. Collinearity and removal of shared information can alter the estimates. Counts excluding zero do not test attenuation.",
+        "note": "Each family gives 22 simultaneous 95% intervals. The all-group mean includes the target. Figure S6D uses the other ten groups’ mean. Both adjustment and sample change between panels C–D (135) and E (103).",
         "file": "TableS07a_regional_correlations",
-        "tier": 2,
-        "rows": 528
+        "rows": 528,
+        "role": "Exploratory analysis",
+        "row": 5
       },
       {
         "id": "S11B",
         "i": 64,
         "title": "Joint tests for each family",
-        "note": "The exclusion count reports how many simultaneous intervals exclude zero. The joint p value tests the family as a whole. The 103 participants with HR form a subset of the 135. Comparing these sets cannot isolate an HR effect.",
+        "note": "The count gives the number of simultaneous intervals excluding zero. The joint p value tests all 22 associations together. The HR-adjusted results use a nested subset of 103 participants. For a paired HR comparison see S12A.",
         "file": "TableS07b_regional_omnibus",
-        "tier": 2,
-        "rows": 24
+        "rows": 24,
+        "role": "Exploratory analysis",
+        "row": 537
       },
       {
         "id": "S11C",
@@ -667,17 +731,19 @@
         "title": "Mean-signal correlations",
         "note": "Estimates use the equal-weight mean of the 11 groups. Intervals are pointwise.",
         "file": "TableS08a_shared_correlations",
-        "tier": 2,
-        "rows": 12
+        "rows": 12,
+        "role": "Exploratory analysis",
+        "row": 565
       },
       {
         "id": "S11D1",
         "i": 66,
         "title": "Single-channel pairing estimates",
-        "note": "Eligible counts precede the same-month peer requirement. The n column gives the matched denominator for D. The two counts coincide in all 84 signal-by-channel rows (112–135 participants).",
+        "note": "Eligible counts precede the same-month peer requirement. The n column gives the sample for D. Both counts coincide for all 84 signal-by-channel combinations (112–135 participants, Figure S7A).",
         "file": "TableS09a_channel_pairing",
-        "tier": 3,
-        "rows": 84
+        "rows": 84,
+        "role": "Exploratory analysis",
+        "row": 581
       },
       {
         "id": "S11D2",
@@ -685,8 +751,9 @@
         "title": "Coverage, weighting and channel checks",
         "note": "The analysis identifies the alternative coverage threshold, assignment, channel or window. The unusable-time rows provide a comparison with signal loss.",
         "file": "TableS09b_channel_sensitivity",
-        "tier": 3,
-        "rows": 36
+        "rows": 36,
+        "role": "Sensitivity analysis",
+        "row": 669
       },
       {
         "id": "S11D3",
@@ -694,78 +761,85 @@
         "title": "Omission of one source or detector",
         "note": "Each omission removes all channels attached to that optode. The eligible and matched counts are shown separately.",
         "file": "TableS09c_leave_optode",
-        "tier": 3,
-        "rows": 62
+        "rows": 62,
+        "role": "Sensitivity analysis",
+        "row": 709
       }
     ]
   },
   {
     "name": "S12",
     "title": "Heart rate and peripheral measures",
-    "links": "Figures 4 and S5",
-    "notes": "The minute-level HR analysis uses 103 participants. For the 102 with same-month peers, see Table S5A for pairing and Table S13 for seven-month reconstruction. Block summaries require complete data in both blocks for each measure separately.",
+    "links": "Related to Figure 4. See also Figure S5.",
+    "notes": "Minute-level heart rate (HR) adjustment uses 103 participants. The 102 with same-month peers contribute to S5A and to seven-month reconstruction in S13. Each block comparison requires paired values for that measure and for ratings.",
     "sections": [
       {
         "id": "S12A",
         "i": 70,
-        "title": "Within-month correlations with and without heart rate adjustment",
-        "note": "The paired change is adjusted minus unadjusted r for the same 103 participants. Correlations use stacked within-month residuals. The singleton month contributes no covariance. Pointwise intervals do not account for multiple comparisons. The estimates concern whole trajectories, not the components in Figure 3.",
+        "title": "Full trajectories before and after heart rate adjustment",
+        "note": "Paired change equals HR-adjusted minus unadjusted r for the same 103 participants. Each r uses stacked within-month residuals for the full series. The month with one participant contributes no covariance. Intervals are pointwise.",
         "file": "TableS08b_matched_HR",
-        "tier": 1,
-        "rows": 18
+        "rows": 18,
+        "role": "Core evidence",
+        "row": 5
       },
       {
         "id": "S12B",
         "i": 69,
-        "title": "Changes in ratings and seven physiological measures",
-        "note": "Text summaries for minutes 6–10 minus 1–5. Spearman ρ relates each change to rating change. See Table S12C for numeric estimates and limits. HR is in beats/min, RR-RMSSD in ms and electrogastrographic (EGG) peak frequency in cycles/min.",
+        "title": "Changes between five-minute blocks by measure",
+        "note": "Spearman ρ relates each change (minutes 6–10 minus 1–5) to rating change. S12C gives the same results numerically. HR is in beats/min, RR-RMSSD in ms and electrogastrographic (EGG) peak frequency in cycles/min.",
         "file": "TableS02d_block_summary",
-        "tier": 2,
-        "rows": 8
+        "rows": 8,
+        "role": "Exploratory analysis",
+        "row": 27
       },
       {
         "id": "S12C",
         "i": 71,
-        "title": "Numerical check of block changes",
-        "note": "The count columns represent decreases, ties and increases. The two limits retain the original participant-bootstrap interval for the correlation.",
+        "title": "Numeric estimates and intervals for the changes in S12B",
+        "note": "These are the numerical values for S12B. Counts show decreases, ties and increases. The limits give the participant-bootstrap interval for the correlation with rating change.",
         "file": "block_recheck",
-        "tier": 2,
-        "rows": 8
+        "rows": 8,
+        "role": "Exploratory analysis",
+        "row": 39
       }
     ]
   },
   {
     "name": "S13",
     "title": "Leave-one-month-out reconstruction",
-    "links": "Table 2 and Figures 4, 5 and S9",
-    "notes": "T uses minute indicators. H adds heart rate, O mean HbO, R further mean HbR and S 22 channel-group deviations. All models include time. The 135 and 103 samples span eight months. The 102 sample spans seven. Positive reductions favor the added predictors.",
+    "links": "Related to Figures 4 and 5 and Table 2. See also Figure S9.",
+    "notes": "All models include minute indicators (T). H adds heart rate, O mean HbO, R mean HbR and S 22 channel-group deviations. Samples of 135 and 103 cover eight months. The 102-person sample covers seven. Positive gains indicate lower error.",
     "sections": [
       {
         "id": "S13A1",
         "i": 77,
         "title": "Held-out model errors with 4,999 bootstrap draws",
-        "note": "Mean squared error (MSE) is in squared rating points. Root mean squared error (RMSE) is in rating points. Linear and remainder errors project the same held-out residuals.",
+        "note": "Mean squared error (MSE) is in squared rating points. Root mean squared error (RMSE) is in rating points. Linear and residual errors project the same held-out errors (Figure 5B). S13D2 compares separate fits.",
         "file": "cv_models",
-        "tier": 1,
-        "rows": 60
+        "rows": 60,
+        "role": "Core evidence",
+        "row": 5
       },
       {
         "id": "S13A2",
         "i": 72,
         "title": "Extended feature sequence with 1,999 bootstrap draws",
-        "note": "For shared steps, use the 4,999-draw intervals in A1 and B1. Their 1,999-draw rows here are for audit only. Use the extended estimates for added HbR and spatial terms. Gains use the previous model. Time-only RMSE refers to T. Win fractions use 0–1.",
+        "note": "For steps shared with S13A1 and S13B1, the main text uses the 4,999-draw estimates. These 1,999-draw results extend the sequence to HbR and spatial terms. Gains use the preceding model. Time-only RMSE refers to T. Win fractions use 0–1.",
         "file": "TableS11a_cv_nested",
-        "tier": 1,
-        "rows": 14
+        "rows": 14,
+        "role": "Sensitivity analysis",
+        "row": 69
       },
       {
         "id": "S13B1",
         "i": 75,
-        "title": "Incremental error reductions and their projections",
-        "note": "Use these 4,999-draw intervals for shared steps. The 102-person sample covers seven months. Relative gain divides MSE reduction by reference MSE. Linear and remainder contributions use percentage points (pp) of the same denominator.",
+        "title": "Error reductions and projections of held-out errors",
+        "note": "The main comparisons use 4,999 bootstrap draws. Relative gain divides the MSE reduction by the reference model’s MSE. The exploratory linear and residual contributions use percentage points (pp) of the same reference. RMSE changes are in rating points.",
         "file": "cv_gains",
-        "tier": 1,
-        "rows": 99
+        "rows": 99,
+        "role": "Core evidence",
+        "row": 87
       },
       {
         "id": "S13B2",
@@ -773,35 +847,39 @@
         "title": "Within-participant and within-month directions",
         "note": "Counts compare held-out performance with the reference. The three quartiles describe participant RMSE reductions in rating points.",
         "file": "cv_wins",
-        "tier": 1,
-        "rows": 22
+        "rows": 22,
+        "role": "Core evidence",
+        "row": 190
       },
       {
         "id": "S13C",
         "i": 76,
-        "title": "Paired incremental value of HbO with and without heart rate",
-        "note": "The contrast subtracts the T → O improvement from H → HO. A common denominator uses T in both arms. Separate denominators use H and T respectively.",
+        "title": "Change in the HbO gain after including heart rate",
+        "note": "Subtract the T → O gain from the H → HO gain. The common reference uses time-only MSE for both gains (Figure S9C). Separate references use H for H → HO and T for T → O. The 102-person analysis omits the month with one participant.",
         "file": "cv_hr_paired",
-        "tier": 1,
-        "rows": 16
+        "rows": 16,
+        "role": "Core evidence",
+        "row": 216
       },
       {
         "id": "S13D1",
         "i": 74,
         "title": "Individual held-out months in the sample of 135",
-        "note": "Each gain uses the previous model in the T → O → OR → ORS sequence. An infinite spatial penalty excludes the spatial features. No month-specific absolute errors are reported.",
+        "note": "Each gain compares consecutive steps in T → O → OR → ORS. An infinite spatial penalty excludes spatial features. S13A1 reports pooled absolute errors.",
         "file": "TableS11c_cv_by_month",
-        "tier": 1,
-        "rows": 48
+        "rows": 48,
+        "role": "Sensitivity analysis",
+        "row": 236
       },
       {
         "id": "S13D2",
         "i": 73,
-        "title": "Pooled permutation tests in the sample of 135",
-        "note": "For 135 participants only, 9,999 one-sided permutations within months compare T with O. Holm correction covers centered and detrended fits. Each fit uses its own target and model. The permutation null differs from the bootstrap precision question.",
+        "title": "Permutation tests for separate centered and detrended fits",
+        "note": "Each fit uses a separate target (centered or detrended). For n = 135, 9,999 within-month permutations compare T with O. Holm adjustment covers the two one-sided tests (Figure S9A).",
         "file": "TableS11b_cv_permutation",
-        "tier": 1,
-        "rows": 2
+        "rows": 2,
+        "role": "Sensitivity analysis",
+        "row": 288
       },
       {
         "id": "S13D3",
@@ -809,43 +887,47 @@
         "title": "Numerical verification of the extended model sequence",
         "note": "Absolute discrepancies compare the recomputed and archived RMSE and gain. Gains use the preceding model in each sequence.",
         "file": "ridge_verification",
-        "tier": 3,
-        "rows": 14
+        "rows": 14,
+        "role": "Sensitivity analysis",
+        "row": 294
       }
     ]
   },
   {
     "name": "S14",
     "title": "Participant folds and model sensitivity",
-    "links": "Figures 5 and S9",
-    "notes": "Each validation split keeps participants intact. The sequence for 135 participants is T → O → OR → ORS. For 103 participants it is T → H → HO → HOR → HORS. Model definitions are in Table S13. Source sections are A, B and D.",
+    "links": "Related to Figure 5 and Table 2. See also Figure S9.",
+    "notes": "A uses fivefold splits by participant. B holds out one acquisition month at a time. The model sequences are T → O → OR → ORS (135) and T → H → HO → HOR → HORS (103). See S13 for definitions. The original sections are A, B and D.",
     "sections": [
       {
         "id": "S14A",
         "i": 80,
         "title": "Thirty repetitions of fivefold validation by participant",
-        "note": "Each repetition produces a pooled estimate. Gain is the percentage MSE reduction relative to the preceding model. Variation across partitions describes sensitivity to splitting.",
+        "note": "Each repetition splits participants into five folds and yields one pooled estimate per model. The step gain is the percentage reduction in MSE relative to the preceding model (points in Figure S9B).",
         "file": "TableS12a_cv_5fold",
-        "tier": 2,
-        "rows": 420
+        "rows": 420,
+        "role": "Sensitivity analysis",
+        "row": 5
       },
       {
         "id": "S14B",
         "i": 81,
-        "title": "Amplitude and averaging rules in the sample of 135",
-        "note": "The first gain uses the preceding model. The second uses time alone. Only the step from OR to ORS spans −1.47% to +0.15% across these four rules. RMSE is in rating points.",
+        "title": "Four averaging and scaling rules with held-out months",
+        "note": "For 135 participants, the OR → ORS step uses OR as the reference. Across four rules, MSE reduction ranges from −1.47% to +0.15%. Negative gains indicate higher error. Gain vs time uses T. RMSE is in rating points.",
         "file": "TableS12b_cv_scaling",
-        "tier": 2,
-        "rows": 12
+        "rows": 12,
+        "role": "Sensitivity analysis",
+        "row": 429
       },
       {
         "id": "S14D",
         "i": 82,
         "title": "Spatial increment under alternative model specifications",
-        "note": "The increment compares the same base model with and without deviations. Unstable gains cannot establish spatial equivalence or identify overfitting or low signal quality.",
+        "note": "Each comparison adds channel-group deviations to the same base model. Read the gains across specifications to assess sensitivity to the choice of model.",
         "file": "TableS12d_spatial_increment",
-        "tier": 2,
-        "rows": 8
+        "rows": 8,
+        "role": "Sensitivity analysis",
+        "row": 445
       }
     ]
   }

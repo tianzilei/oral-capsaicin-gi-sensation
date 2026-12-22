@@ -6,7 +6,7 @@
     "permitted_target": "来源确定性审计",
     "scientific_gate": "明确来源与唯一归属；缺来源保持缺失",
     "historical_run_reference": "private-computation/runs/science_completion_20261003T180414Z_fc7855a4",
-    "current_reporting_table": "data/published/20261023/tables/TableS1_all18_modules.csv"
+    "current_reporting_table": "data/aggregate_sources/method_inputs/all18_modules.csv"
   },
   {
     "id": "U01",
@@ -15,7 +15,7 @@
     "permitted_target": "实测观察过程与代数情景",
     "scientific_gate": "整队列逐次重算分钟分母；零支持未定义；首次E/T非事件时刻",
     "historical_run_reference": "private-computation/runs/dask_observation_bootstrap_20261003T090651Z_ad45a53d",
-    "current_reporting_table": "data/published/20261023/tables/TableS1_all18_modules.csv",
+    "current_reporting_table": "data/aggregate_sources/method_inputs/all18_modules.csv",
     "final_result_sources": [
       "data/aggregate_sources/20261004/observations/VAS_observation_summary.json"
     ],
@@ -30,7 +30,7 @@
     "permitted_target": "工作模型平滑趋势",
     "scientific_gate": "经验均值对照和越界/协方差诊断；不声称总体实测均值",
     "historical_run_reference": "private-computation/runs/dask_R_prepared_20261003T134447Z_82432c21",
-    "current_reporting_table": "data/published/20261023/tables/TableS1_all18_modules.csv",
+    "current_reporting_table": "data/aggregate_sources/method_inputs/all18_modules.csv",
     "final_result_sources": [
       "data/aggregate_sources/20261004/R_main/gamm_summary.json"
     ],
@@ -45,11 +45,11 @@
     "permitted_target": "完整者FPCA与稀疏工作模型分别报告",
     "scientific_gate": "同权个人常数重建基线；近重子空间；非信息采样未确认",
     "historical_run_reference": "private-computation/runs/dask_R_prepared_20261003T171859Z_7cec37d3",
-    "current_reporting_table": "data/published/20261023/tables/TableS1_all18_modules.csv",
+    "current_reporting_table": "data/aggregate_sources/method_inputs/all18_modules.csv",
     "final_result_sources": [
       "data/aggregate_sources/20261004/FPCA_precision/complete_summary.json",
       "data/aggregate_sources/20261004/R_main/sparse_summary.json",
-      "data/published/20261004/tables/TableS15_FPCA_reconstruction_all_repeats.csv"
+      "data/aggregate_sources/method_inputs/FPCA_reconstruction_all_repeats.csv"
     ],
     "final_method_configurations": [
       "config/dask_R_complete_precision_20261004_v1.json",
@@ -63,7 +63,7 @@
     "permitted_target": "经验分区稳定性",
     "scientific_gate": "旧全人ARI保留；新增unique OOB及共同支持契约；非临床表型",
     "historical_run_reference": "private-computation/runs/dask_python_remaining_20261003T114938Z_3ce82611",
-    "current_reporting_table": "data/published/20261023/tables/TableS1_all18_modules.csv",
+    "current_reporting_table": "data/aggregate_sources/method_inputs/all18_modules.csv",
     "final_result_sources": [
       "data/aggregate_sources/20261004/python_remaining/cluster_summary.json"
     ],
@@ -78,9 +78,9 @@
     "permitted_target": "训练定义分区的shapelet恢复",
     "scientific_gate": "现有折内指标正确保留；补缺类/权重；禁止测试Hungarian优化",
     "historical_run_reference": "private-computation/runs/dask_python_remaining_20261003T114938Z_3ce82611",
-    "current_reporting_table": "data/published/20261023/tables/TableS1_all18_modules.csv",
+    "current_reporting_table": "data/aggregate_sources/method_inputs/all18_modules.csv",
     "final_result_sources": [
-      "data/published/20261004/tables/TableS10_partition_recovery_and_baseline.csv"
+      "data/aggregate_sources/method_inputs/partition_recovery_and_baseline.csv"
     ],
     "final_method_configurations": [
       "config/dask_python_remaining_20261003_v1.json"
@@ -93,7 +93,7 @@
     "permitted_target": "波动残差负担深度描述",
     "scientific_gate": "真相邻；完整面积；零宽离散区间；深度非置信带",
     "historical_run_reference": "private-computation/runs/dask_variability_bootstrap_20261003T105251Z_43abcbc2",
-    "current_reporting_table": "data/published/20261023/tables/TableS1_all18_modules.csv",
+    "current_reporting_table": "data/aggregate_sources/method_inputs/all18_modules.csv",
     "final_result_sources": [
       "data/aggregate_sources/20261004/variability/U06_variability_summary.json"
     ],
@@ -108,7 +108,7 @@
     "permitted_target": "症状部位Rome规则及共现",
     "scientific_gate": "保留缺失/配对分母；描述无需强制检验或诊断",
     "historical_run_reference": "private-computation/runs/science_completion_20261003T180414Z_fc7855a4",
-    "current_reporting_table": "data/published/20261023/tables/TableS1_all18_modules.csv",
+    "current_reporting_table": "data/aggregate_sources/method_inputs/all18_modules.csv",
     "final_result_sources": [
       "data/aggregate_sources/20261004/completion/symptoms_summary.json"
     ],
@@ -123,7 +123,7 @@
     "permitted_target": "ECG人内候选关联",
     "scientific_gate": "来源QC固定条件；杠杆/支持；RR不是NN；主要p/q空",
     "historical_run_reference": "private-computation/runs/dask_python_remaining_20261003T114938Z_3ce82611",
-    "current_reporting_table": "data/published/20261023/tables/TableS1_all18_modules.csv",
+    "current_reporting_table": "data/aggregate_sources/method_inputs/all18_modules.csv",
     "final_result_sources": [
       "data/aggregate_sources/20261004/python_remaining/candidate_summary.json"
     ],
@@ -137,8 +137,8 @@
         "config/physiology_extension_20261017_v1.json"
       ],
       "results": [
-        "data/published/20261027/tables/TableS23_physiological_inference_all_161.csv",
-        "data/published/20261027/tables/TableS27_expanded_physiology_all54.csv"
+        "data/aggregate_sources/20261017/physiology_20261017/all_161_results.csv",
+        "data/aggregate_sources/20261017/physiology_extension_20261017/core_54_results_verified.csv"
       ]
     }
   },
@@ -149,7 +149,7 @@
     "permitted_target": "Hb人内及22联合候选",
     "scientific_gate": "SD尺度/人FE目标；同样本SSE不当OOF增益；主要p/q空",
     "historical_run_reference": "private-computation/runs/dask_python_remaining_20261003T114938Z_3ce82611",
-    "current_reporting_table": "data/published/20261023/tables/TableS1_all18_modules.csv",
+    "current_reporting_table": "data/aggregate_sources/method_inputs/all18_modules.csv",
     "final_result_sources": [
       "data/aggregate_sources/20261004/python_remaining/candidate_summary.json"
     ],
@@ -163,8 +163,8 @@
         "config/physiology_extension_20261017_v1.json"
       ],
       "results": [
-        "data/published/20261027/tables/TableS23_physiological_inference_all_161.csv",
-        "data/published/20261027/tables/TableS27_expanded_physiology_all54.csv"
+        "data/aggregate_sources/20261017/physiology_20261017/all_161_results.csv",
+        "data/aggregate_sources/20261017/physiology_extension_20261017/core_54_results_verified.csv"
       ]
     }
   },
@@ -175,7 +175,7 @@
     "permitted_target": "66中性谱与Hb候选",
     "scientific_gate": "谱泄漏与相干自由度审计；禁块shuffle；非胃源/脑源确认",
     "historical_run_reference": "private-computation/runs/dask_python_remaining_20261003T114938Z_3ce82611",
-    "current_reporting_table": "data/published/20261023/tables/TableS1_all18_modules.csv",
+    "current_reporting_table": "data/aggregate_sources/method_inputs/all18_modules.csv",
     "final_result_sources": [
       "data/aggregate_sources/20261004/python_remaining/candidate_summary.json"
     ],
@@ -189,8 +189,8 @@
         "config/physiology_extension_20261017_v1.json"
       ],
       "results": [
-        "data/published/20261027/tables/TableS23_physiological_inference_all_161.csv",
-        "data/published/20261027/tables/TableS27_expanded_physiology_all54.csv"
+        "data/aggregate_sources/20261017/physiology_20261017/all_161_results.csv",
+        "data/aggregate_sources/20261017/physiology_extension_20261017/core_54_results_verified.csv"
       ]
     }
   },
@@ -201,9 +201,9 @@
     "permitted_target": "21人可行开发分类",
     "scientific_gate": "不可估计折保留；不强制单变量；sealed关闭；无外部验证",
     "historical_run_reference": "private-computation/runs/dask_python_remaining_20261003T114938Z_3ce82611",
-    "current_reporting_table": "data/published/20261023/tables/TableS1_all18_modules.csv",
+    "current_reporting_table": "data/aggregate_sources/method_inputs/all18_modules.csv",
     "final_result_sources": [
-      "data/published/20261004/tables/TableS10_partition_recovery_and_baseline.csv"
+      "data/aggregate_sources/method_inputs/partition_recovery_and_baseline.csv"
     ],
     "final_method_configurations": [
       "config/dask_python_remaining_20261003_v1.json"
@@ -216,9 +216,9 @@
     "permitted_target": "3/5/8分钟前缀分区恢复",
     "scientific_gate": "同折同代码本；不混跨折rawcodes；无调参无需强加内4折",
     "historical_run_reference": "private-computation/runs/dask_python_remaining_20261003T114938Z_3ce82611",
-    "current_reporting_table": "data/published/20261023/tables/TableS1_all18_modules.csv",
+    "current_reporting_table": "data/aggregate_sources/method_inputs/all18_modules.csv",
     "final_result_sources": [
-      "data/published/20261004/tables/TableS10_partition_recovery_and_baseline.csv"
+      "data/aggregate_sources/method_inputs/partition_recovery_and_baseline.csv"
     ],
     "final_method_configurations": [
       "config/dask_python_remaining_20261003_v1.json"
@@ -231,9 +231,9 @@
     "permitted_target": "两个未来实测评分的内部评价",
     "scientific_gate": "配对MAE/RMSE；213/206人；固定OOF经验范围非覆盖校准",
     "historical_run_reference": "private-computation/runs/dask_prediction_repeats_20261003T105043Z_8eaf27a2",
-    "current_reporting_table": "data/published/20261023/tables/TableS1_all18_modules.csv",
+    "current_reporting_table": "data/aggregate_sources/method_inputs/all18_modules.csv",
     "final_result_sources": [
-      "data/published/20261004/tables/TableS13_prediction_all20_repeats.csv"
+      "data/aggregate_sources/method_inputs/prediction_all20_repeats.csv"
     ],
     "final_method_configurations": [
       "config/dask_prediction_repeats_20261003_v1.json"
@@ -246,7 +246,7 @@
     "permitted_target": "已知安全/中止记录",
     "scientific_gate": "未知事件不作0；不凭首次编码推真实CIF或完整安全发生率",
     "historical_run_reference": "private-computation/runs/dask_observation_bootstrap_20261003T090651Z_ad45a53d",
-    "current_reporting_table": "data/published/20261023/tables/TableS1_all18_modules.csv"
+    "current_reporting_table": "data/aggregate_sources/method_inputs/all18_modules.csv"
   },
   {
     "id": "U15",
@@ -255,7 +255,7 @@
     "permitted_target": "投影导数与另立有限变化开发",
     "scientific_gate": "旧目标未验收；投影权重真值；覆盖/FWER/宽度/功效待校准",
     "historical_run_reference": "private-computation/runs/science_completion_20261003T180414Z_fc7855a4",
-    "current_reporting_table": "data/published/20261023/tables/TableS1_all18_modules.csv",
+    "current_reporting_table": "data/aggregate_sources/method_inputs/all18_modules.csv",
     "final_result_sources": [
       "data/aggregate_sources/20261004/completion/finite_changes_summary.json"
     ],
@@ -270,7 +270,7 @@
     "permitted_target": "S1/S2/S3转移估计器开发",
     "scientific_gate": "停机时序；未知停留起点/右删失；真实阈值/回归未具备",
     "historical_run_reference": "",
-    "current_reporting_table": "data/published/20261023/tables/TableS1_all18_modules.csv"
+    "current_reporting_table": "data/aggregate_sources/method_inputs/all18_modules.csv"
   },
   {
     "id": "U17",
@@ -279,6 +279,6 @@
     "permitted_target": "短谱/相干/时钟压力设计",
     "scientific_gate": "原双不相交需512秒；平滑带宽非置信界；相位科学gate保留",
     "historical_run_reference": "",
-    "current_reporting_table": "data/published/20261023/tables/TableS1_all18_modules.csv"
+    "current_reporting_table": "data/aggregate_sources/method_inputs/all18_modules.csv"
   }
 ]

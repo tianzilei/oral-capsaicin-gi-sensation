@@ -1,4 +1,4 @@
-n,Model step,RMSE (points),"MSE reduction, % [95% interval]","Participants improved, n","Months improved, n",Bootstrap draws
+n,Model step,RMSE (points),"MSE reduction, % [95% CI]","Lower MSE (people, n)","Lower MSE (months, n)",Bootstrap draws
 135,T,1.364,Reference,—,—,—
 135,T → O,1.330,"4.94 [0.31, 9.76]",75,7,4999
 135,O → OR,1.331,"−0.20 [−4.43, 0.55]",65,3,1999

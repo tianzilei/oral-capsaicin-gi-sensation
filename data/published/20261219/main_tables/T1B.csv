@@ -1,4 +1,4 @@
-Optical data,n,Mean rating (points),Mean slope (points/min),Block change (points),"Observed at minute 20, n (%)"
+Optical data,n,Mean rating (points),Mean slope (points/min),Block change (points),"Observed at min 20, n (%)"
 Complete imaging,135,3.784,−0.015,−0.199,39 (28.9%)
 No optical file,29,3.955,0.144,0.697,10 (34.5%)
 Incomplete optical coverage,42,3.226,−0.143,−0.910,7 (16.7%)
