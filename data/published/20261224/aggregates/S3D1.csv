@@ -1,0 +1,4 @@
+group,n,n_ecg,n_egg,has_emg,digital,digital_changes,other_channels,starts_at_segment,emg_600s_finite_variable,emg_nonflat
+all_ACQ,137,411,274,14,14,13,0,1,14,14
+Hb164_ACQ125,125,375,250,14,14,13,0,1,14,14
+HR124,124,372,248,14,14,13,0,1,14,14

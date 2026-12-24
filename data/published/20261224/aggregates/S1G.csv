@@ -1,0 +1,7 @@
+sample,n,windows,native,additional,paired
+Cohort,193,10 x 1 min,129,30,159
+Cohort,193,2 x 5 min,130,30,160
+Equal regions,137,10 x 1 min,104,23,127
+Equal regions,137,2 x 5 min,105,23,128
+Common channels,164,10 x 1 min,124,29,153
+Common channels,164,2 x 5 min,125,29,154

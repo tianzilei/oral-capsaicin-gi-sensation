@@ -4,6 +4,7 @@
 | --- | --- |
 | `run.py`, `src/capsaicin/cli.py` | Environment information, aggregate inventory, synthetic demo and wide-table validation |
 | `coherence/`, `R/coherence.R` | [Within-month comparisons, component analysis and concurrent reconstruction](coherence.md) |
+| `scripts/analysis_v11/` | Current temporal and heart rate calculations and displays using the [December 24 inputs](../data/published/20261224/) |
 | `scripts/coherence/build.py` | Study figures, tables and workbook verification |
 | `contracts.py`, `qc.py`, `stopping.py` | Input tokens, observation counts and adjacent-time summaries |
 | `analysis.py`, `R/vas_models.R` | Explicitly provisional working-model execution with local inputs |
@@ -16,7 +17,7 @@
 | `reference_validation.py`, `readiness.py`, `states.py` | Reference-admission contracts and scientific readiness gates |
 | `privacy.py`, `scripts/deidentify_data.py` | Restricted random-ID export to a separate destination |
 | `final_figures.py`, `final_artifacts.py`, `aligned_artifacts.py` | Aggregate plotting and numbered table export |
-| `scripts/build_final_artifacts.py` | Rebuild the current displays from aggregate data |
+| `scripts/build_final_artifacts.py` | Rebuild the earlier displays from aggregate data |
 | `descriptive_reporting.py`, `scripts/build_descriptive_tables.py` | Early ratings by eventual stopping status, recording and model inclusion comparisons, and FPCA peak-score correlations |
 | `scripts/verify_public_release.py`, `scripts/verify_repository_structure.py` | Current publication-tree checks |
 | `R/`, remaining script helpers | Numerical functions and standalone statistical helpers |

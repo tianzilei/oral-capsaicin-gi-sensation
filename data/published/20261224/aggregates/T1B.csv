@@ -1,0 +1,4 @@
+Optical data,n,Mean rating (points),Mean slope (points/min),Block change (points),"Observed at min 20, n (%)"
+Complete imaging,164,3.748,-0.032,-0.302,46 (28.0%)
+No manufacturer export,6,3.600,0.285,1.533,2 (33.3%)
+Optical QC exclusion,15,2.467,-0.207,-1.147,0 (0.0%)

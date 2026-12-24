@@ -1,0 +1,3 @@
+order,matches_all,matches_channels,max_weight_gap,distance_cor,median_midpoint_error_mm,max_midpoint_error_mm
+legacy_nfri_input_order,31,0,1.0,0.2321328113639817,60.8717687280388,126.36554154779168
+digitize_index_order,73,42,5.000000000032756e-06,0.991003413020666,2.530119065165241,10.096754473041768

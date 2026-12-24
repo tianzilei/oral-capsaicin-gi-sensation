@@ -1,0 +1,3 @@
+T → O target and input,"MSE reduction, % [95% CI]","Lower MSE (people, n)","Lower MSE (months, n)",Holm-adjusted p
+Mean centered,"2.89 [-0.74, 6.83]",90,7,0.0018
+Linearly detrended,"0.35 [-1.21, 2.08]",79,5,0.0978
